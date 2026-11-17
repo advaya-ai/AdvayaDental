@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+__pycache__/
+*.pyc
+
+# Instagram automation runtime state
+automations/instagram/inbox/
+automations/instagram/posted/
+automations/instagram/queue/

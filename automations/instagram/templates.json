@@ -1,0 +1,21 @@
+{
+  "_readme": "Keyword auto-replies for Instagram DMs. A DM matching any keyword (case-insensitive, whole word or phrase) gets that reply once per conversation per template. Set enabled=true only after you approve the reply text. Non-matching DMs are flagged in inbox/flagged.txt for you.",
+  "enabled": true,
+  "templates": [
+    {
+      "name": "pricing",
+      "keywords": ["price", "pricing", "cost", "how much", "charges", "fees", "quote"],
+      "reply": "Thanks for reaching out! Pricing depends on the workflow we automate. Share your business type and the task you want to automate, and we'll send a quick estimate. You can also book a free audit call on our website."
+    },
+    {
+      "name": "demo",
+      "keywords": ["demo", "call", "meeting", "book", "audit", "consultation"],
+      "reply": "Happy to show you! Book a free audit call on our website and we'll walk through your workflow and where AI can safely help."
+    },
+    {
+      "name": "greeting",
+      "keywords": ["hi", "hello", "hey", "hii"],
+      "reply": "Hi! Thanks for messaging Advaya AI. What would you like to automate in your business? Tell us a bit about it and we'll get back to you."
+    }
+  ]
+}
