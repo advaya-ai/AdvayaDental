@@ -1,0 +1,628 @@
+{
+ "name": "RD-03 Recovery Desk - Housekeeper (expiry, stuck sends, cleanup)",
+ "flow": [
+  {
+   "id": 1,
+   "module": "util:SetVariables",
+   "version": 1,
+   "parameters": {},
+   "mapper": {
+    "variables": [
+     {
+      "name": "tz",
+      "value": "Asia/Kolkata"
+     },
+     {
+      "name": "alert_email",
+      "value": "ai.advaya@gmail.com"
+     }
+    ]
+   },
+   "metadata": {
+    "designer": {
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": 2,
+   "module": "builtin:BasicRouter",
+   "version": 1,
+   "parameters": {},
+   "mapper": {},
+   "routes": [
+    {
+     "flow": [
+      {
+       "id": 10,
+       "module": "datastore:SearchRecord",
+       "version": 1,
+       "parameters": {
+        "datastore": 261518,
+        "limit": 50,
+        "continueWhenNoRes": false
+       },
+       "mapper": {
+        "filter": [
+         [
+          {
+           "a": "status",
+           "o": "text:equal",
+           "b": "SENT"
+          },
+          {
+           "a": "expires_at",
+           "o": "date:less",
+           "b": "{{now}}"
+          }
+         ]
+        ],
+        "sort": []
+       },
+       "metadata": {
+        "designer": {
+         "x": 600,
+         "y": 0
+        }
+       }
+      },
+      {
+       "id": 11,
+       "module": "datastore:UpdateRecord",
+       "version": 1,
+       "parameters": {
+        "datastore": 261518
+       },
+       "mapper": {
+        "key": "{{10.offer_id}}",
+        "data": {
+         "status": "EXPIRED",
+         "updated_at": "{{now}}"
+        },
+        "upsert": false,
+        "overwriteArrays": false
+       },
+       "metadata": {
+        "designer": {
+         "x": 900,
+         "y": 0
+        }
+       }
+      },
+      {
+       "id": 12,
+       "module": "datastore:GetRecord",
+       "version": 1,
+       "parameters": {
+        "datastore": 261520
+       },
+       "mapper": {
+        "key": "{{10.slot_key}}",
+        "returnWrapped": false
+       },
+       "metadata": {
+        "designer": {
+         "x": 1200,
+         "y": 0
+        }
+       }
+      },
+      {
+       "id": 13,
+       "module": "datastore:DeleteRecord",
+       "version": 1,
+       "parameters": {
+        "datastore": 261520
+       },
+       "mapper": {
+        "key": "{{10.slot_key}}"
+       },
+       "onerror": [
+        {
+         "id": 131,
+         "module": "builtin:Ignore",
+         "version": 1,
+         "parameters": {},
+         "mapper": {},
+         "metadata": {
+          "designer": {
+           "x": 1500,
+           "y": 260
+          }
+         }
+        }
+       ],
+       "filter": {
+        "name": "Lock belongs to this offer",
+        "conditions": [
+         [
+          {
+           "a": "{{12.ref}}",
+           "o": "text:equal",
+           "b": "{{10.offer_id}}"
+          }
+         ]
+        ]
+       },
+       "metadata": {
+        "designer": {
+         "x": 1500,
+         "y": 0
+        }
+       }
+      },
+      {
+       "id": 14,
+       "module": "datastore:GetRecord",
+       "version": 1,
+       "parameters": {
+        "datastore": 261519
+       },
+       "mapper": {
+        "key": "{{10.phone}}",
+        "returnWrapped": false
+       },
+       "metadata": {
+        "designer": {
+         "x": 1800,
+         "y": 0
+        }
+       }
+      },
+      {
+       "id": 15,
+       "module": "datastore:UpdateRecord",
+       "version": 1,
+       "parameters": {
+        "datastore": 261519
+       },
+       "mapper": {
+        "key": "{{10.phone}}",
+        "data": {
+         "active_offer_id": ""
+        },
+        "upsert": false,
+        "overwriteArrays": false
+       },
+       "filter": {
+        "name": "Contact still points at this offer",
+        "conditions": [
+         [
+          {
+           "a": "{{14.active_offer_id}}",
+           "o": "text:equal",
+           "b": "{{10.offer_id}}"
+          }
+         ]
+        ]
+       },
+       "metadata": {
+        "designer": {
+         "x": 2100,
+         "y": 0
+        }
+       }
+      },
+      {
+       "id": 16,
+       "module": "google-sheets:addRow",
+       "version": 2,
+       "parameters": {
+        "__IMTCONN__": 12860284
+       },
+       "mapper": {
+        "mode": "fromAll",
+        "spreadsheetId": "1RzfxVL3z0NnuJXEai3hOOqAul1dRUmhTd0dMWs0LsVc",
+        "sheetId": "Inbox",
+        "includesHeaders": true,
+        "insertDataOption": "INSERT_ROWS",
+        "useColumnHeaders": false,
+        "valueInputOption": "RAW",
+        "insertUnformatted": false,
+        "values": {
+         "0": "{{formatDate(now; \"YYYY-MM-DD HH:mm\"; \"Asia/Kolkata\")}}",
+         "1": "{{10.phone}}",
+         "2": "{{10.patient_name}}",
+         "3": "{{10.offer_id}}",
+         "4": "No reply before the hold ended. Good candidate for one polite callback.",
+         "5": "NO"
+        }
+       },
+       "onerror": [
+        {
+         "id": 161,
+         "module": "builtin:Ignore",
+         "version": 1,
+         "parameters": {},
+         "mapper": {},
+         "metadata": {
+          "designer": {
+           "x": 2400,
+           "y": 260
+          }
+         }
+        }
+       ],
+       "metadata": {
+        "designer": {
+         "x": 2400,
+         "y": 0
+        }
+       }
+      },
+      {
+       "id": 17,
+       "module": "google-sheets:filterRows",
+       "version": 2,
+       "parameters": {
+        "__IMTCONN__": 12860284
+       },
+       "mapper": {
+        "from": "share",
+        "spreadsheetId": "1RzfxVL3z0NnuJXEai3hOOqAul1dRUmhTd0dMWs0LsVc",
+        "sheetId": "Offers",
+        "tableFirstRow": "A1:Z1",
+        "includesHeaders": true,
+        "limit": 1,
+        "filter": [
+         [
+          {
+           "a": "A",
+           "b": "{{10.offer_id}}",
+           "o": "text:equal"
+          }
+         ]
+        ],
+        "valueRenderOption": "FORMATTED_VALUE",
+        "dateTimeRenderOption": "FORMATTED_STRING"
+       },
+       "metadata": {
+        "designer": {
+         "x": 2700,
+         "y": 0
+        }
+       }
+      },
+      {
+       "id": 18,
+       "module": "google-sheets:updateRow",
+       "version": 2,
+       "parameters": {
+        "__IMTCONN__": 12860284
+       },
+       "mapper": {
+        "mode": "map",
+        "spreadsheetId": "1RzfxVL3z0NnuJXEai3hOOqAul1dRUmhTd0dMWs0LsVc",
+        "sheetId": "Offers",
+        "rowNumber": "{{17.`__ROW_NUMBER__`}}",
+        "tableFirstRow": "A1:Z1",
+        "values": {
+         "1": "EXPIRED_NO_REPLY",
+         "18": "No reply in time. Next queued patient gets the slot.",
+         "19": "{{formatDate(now; \"YYYY-MM-DD HH:mm\"; \"Asia/Kolkata\")}}"
+        },
+        "valueInputOption": "RAW"
+       },
+       "metadata": {
+        "designer": {
+         "x": 3000,
+         "y": 0
+        }
+       }
+      }
+     ]
+    },
+    {
+     "flow": [
+      {
+       "id": 20,
+       "module": "datastore:SearchRecord",
+       "version": 1,
+       "parameters": {
+        "datastore": 261518,
+        "limit": 50,
+        "continueWhenNoRes": false
+       },
+       "mapper": {
+        "filter": [
+         [
+          {
+           "a": "status",
+           "o": "text:equal",
+           "b": "SENDING"
+          },
+          {
+           "a": "updated_at",
+           "o": "date:less",
+           "b": "{{addMinutes(now; -30)}}"
+          }
+         ]
+        ],
+        "sort": []
+       },
+       "metadata": {
+        "designer": {
+         "x": 600,
+         "y": 360
+        }
+       }
+      },
+      {
+       "id": 21,
+       "module": "datastore:UpdateRecord",
+       "version": 1,
+       "parameters": {
+        "datastore": 261518
+       },
+       "mapper": {
+        "key": "{{20.offer_id}}",
+        "data": {
+         "status": "FAILED_UNKNOWN",
+         "updated_at": "{{now}}",
+         "last_error": "Run stopped mid-send. Check Twilio logs before retrying."
+        },
+        "upsert": false,
+        "overwriteArrays": false
+       },
+       "metadata": {
+        "designer": {
+         "x": 900,
+         "y": 360
+        }
+       }
+      },
+      {
+       "id": 22,
+       "module": "datastore:GetRecord",
+       "version": 1,
+       "parameters": {
+        "datastore": 261520
+       },
+       "mapper": {
+        "key": "{{20.slot_key}}",
+        "returnWrapped": false
+       },
+       "metadata": {
+        "designer": {
+         "x": 1200,
+         "y": 360
+        }
+       }
+      },
+      {
+       "id": 23,
+       "module": "datastore:DeleteRecord",
+       "version": 1,
+       "parameters": {
+        "datastore": 261520
+       },
+       "mapper": {
+        "key": "{{20.slot_key}}"
+       },
+       "onerror": [
+        {
+         "id": 231,
+         "module": "builtin:Ignore",
+         "version": 1,
+         "parameters": {},
+         "mapper": {},
+         "metadata": {
+          "designer": {
+           "x": 1500,
+           "y": 620
+          }
+         }
+        }
+       ],
+       "filter": {
+        "name": "Lock belongs to this offer",
+        "conditions": [
+         [
+          {
+           "a": "{{22.ref}}",
+           "o": "text:equal",
+           "b": "{{20.offer_id}}"
+          }
+         ]
+        ]
+       },
+       "metadata": {
+        "designer": {
+         "x": 1500,
+         "y": 360
+        }
+       }
+      },
+      {
+       "id": 24,
+       "module": "email:ActionSendEmail",
+       "version": 7,
+       "parameters": {
+        "account": 12788593,
+        "saveAfterSent": false
+       },
+       "mapper": {
+        "to": [
+         "{{1.alert_email}}"
+        ],
+        "subject": "Recovery Desk: send result unknown ({{20.offer_id}})",
+        "contentType": "html",
+        "html": "<p>The offer to {{20.patient_name}} ({{20.phone}}) stopped mid-send. Check the Twilio message log: if it was delivered, set the sheet status to SENT by hand; if not, clear the status to retry.</p>"
+       },
+       "onerror": [
+        {
+         "id": 241,
+         "module": "builtin:Ignore",
+         "version": 1,
+         "parameters": {},
+         "mapper": {},
+         "metadata": {
+          "designer": {
+           "x": 1800,
+           "y": 620
+          }
+         }
+        }
+       ],
+       "metadata": {
+        "designer": {
+         "x": 1800,
+         "y": 360
+        }
+       }
+      },
+      {
+       "id": 25,
+       "module": "google-sheets:filterRows",
+       "version": 2,
+       "parameters": {
+        "__IMTCONN__": 12860284
+       },
+       "mapper": {
+        "from": "share",
+        "spreadsheetId": "1RzfxVL3z0NnuJXEai3hOOqAul1dRUmhTd0dMWs0LsVc",
+        "sheetId": "Offers",
+        "tableFirstRow": "A1:Z1",
+        "includesHeaders": true,
+        "limit": 1,
+        "filter": [
+         [
+          {
+           "a": "A",
+           "b": "{{20.offer_id}}",
+           "o": "text:equal"
+          }
+         ]
+        ],
+        "valueRenderOption": "FORMATTED_VALUE",
+        "dateTimeRenderOption": "FORMATTED_STRING"
+       },
+       "metadata": {
+        "designer": {
+         "x": 2100,
+         "y": 360
+        }
+       }
+      },
+      {
+       "id": 26,
+       "module": "google-sheets:updateRow",
+       "version": 2,
+       "parameters": {
+        "__IMTCONN__": 12860284
+       },
+       "mapper": {
+        "mode": "map",
+        "spreadsheetId": "1RzfxVL3z0NnuJXEai3hOOqAul1dRUmhTd0dMWs0LsVc",
+        "sheetId": "Offers",
+        "rowNumber": "{{25.`__ROW_NUMBER__`}}",
+        "tableFirstRow": "A1:Z1",
+        "values": {
+         "1": "FAILED_UNKNOWN",
+         "18": "Stopped mid-send. Check Twilio before retrying.",
+         "19": "{{formatDate(now; \"YYYY-MM-DD HH:mm\"; \"Asia/Kolkata\")}}"
+        },
+        "valueInputOption": "RAW"
+       },
+       "metadata": {
+        "designer": {
+         "x": 2400,
+         "y": 360
+        }
+       }
+      }
+     ]
+    },
+    {
+     "flow": [
+      {
+       "id": 30,
+       "module": "datastore:SearchRecord",
+       "version": 1,
+       "parameters": {
+        "datastore": 261520,
+        "limit": 200,
+        "continueWhenNoRes": false
+       },
+       "mapper": {
+        "filter": [
+         [
+          {
+           "a": "expires_at",
+           "o": "date:less",
+           "b": "{{now}}"
+          }
+         ]
+        ],
+        "sort": []
+       },
+       "metadata": {
+        "designer": {
+         "x": 600,
+         "y": 720
+        }
+       }
+      },
+      {
+       "id": 31,
+       "module": "datastore:DeleteRecord",
+       "version": 1,
+       "parameters": {
+        "datastore": 261520
+       },
+       "mapper": {
+        "key": "{{30.key}}"
+       },
+       "onerror": [
+        {
+         "id": 311,
+         "module": "builtin:Ignore",
+         "version": 1,
+         "parameters": {},
+         "mapper": {},
+         "metadata": {
+          "designer": {
+           "x": 900,
+           "y": 980
+          }
+         }
+        }
+       ],
+       "metadata": {
+        "designer": {
+         "x": 900,
+         "y": 720
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "metadata": {
+    "designer": {
+     "x": 300,
+     "y": 0
+    }
+   }
+  }
+ ],
+ "metadata": {
+  "instant": false,
+  "version": 1,
+  "scenario": {
+   "roundtrips": 1,
+   "maxErrors": 3,
+   "autoCommit": true,
+   "autoCommitTriggerLast": true,
+   "sequential": false,
+   "confidential": true,
+   "dataloss": false,
+   "dlq": true,
+   "freshVariables": false
+  },
+  "designer": {
+   "orphans": []
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "name": "RD-05 Recovery Desk - Monday Report",
+ "flow": [
+  {
+   "id": 1,
+   "module": "util:SetVariables",
+   "version": 1,
+   "parameters": {},
+   "mapper": {
+    "variables": [
+     {
+      "name": "tz",
+      "value": "Asia/Kolkata"
+     },
+     {
+      "name": "clinic_name",
+      "value": "Advaya Dental"
+     },
+     {
+      "name": "alert_email",
+      "value": "ai.advaya@gmail.com"
+     }
+    ]
+   },
+   "metadata": {
+    "designer": {
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": 2,
+   "module": "datastore:SearchRecord",
+   "version": 1,
+   "parameters": {
+    "datastore": 261518,
+    "limit": 2000,
+    "continueWhenNoRes": true
+   },
+   "mapper": {
+    "filter": [
+     [
+      {
+       "a": "sent_at",
+       "o": "date:greater",
+       "b": "{{addDays(now; -7)}}"
+      }
+     ]
+    ],
+    "sort": []
+   },
+   "metadata": {
+    "designer": {
+     "x": 300,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": 3,
+   "module": "builtin:BasicAggregator",
+   "version": 1,
+   "parameters": {
+    "feeder": 2
+   },
+   "mapper": {
+    "one": "{{if(2.offer_id; 1; 0)}}",
+    "replied": "{{if(2.replied_at; 1; 0)}}",
+    "booked": "{{if(2.status = \"BOOKED\"; 1; 0)}}",
+    "value": "{{if(2.status = \"BOOKED\"; ifempty(2.est_value; 0); 0)}}",
+    "declined": "{{if(2.status = \"DECLINED\"; 1; 0)}}",
+    "optout": "{{if(2.status = \"OPTED_OUT\"; 1; 0)}}",
+    "expired": "{{if(2.status = \"EXPIRED\"; 1; 0)}}",
+    "failed": "{{if(contains(2.status; \"FAILED\"); 1; 0)}}",
+    "missed": "{{if(2.status = \"SLOT_TAKEN\"; 1; if(2.status = \"LATE_REPLY\"; 1; 0))}}",
+    "read": "{{if(2.read_at; 1; 0)}}"
+   },
+   "metadata": {
+    "designer": {
+     "x": 600,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": 4,
+   "module": "email:ActionSendEmail",
+   "version": 7,
+   "parameters": {
+    "account": 12788593,
+    "saveAfterSent": false
+   },
+   "mapper": {
+    "to": [
+     "{{1.alert_email}}"
+    ],
+    "subject": "Monday recovery report - {{1.clinic_name}}",
+    "contentType": "html",
+    "html": "<div style=\"font-family:Arial,sans-serif;max-width:560px\"><h2 style=\"margin:0 0 4px\">Monday recovery report</h2><p style=\"color:#666;margin:0 0 16px\">{{1.clinic_name}} - offers sent {{formatDate(addDays(now; -7); \"D MMM\"; 1.tz)}} to {{formatDate(now; \"D MMM YYYY\"; 1.tz)}}</p><table style=\"border-collapse:collapse;width:100%\"><tr><td style=\"padding:8px 12px;border-bottom:1px solid #eee\">Offers sent</td><td style=\"padding:8px 12px;border-bottom:1px solid #eee;text-align:right\">{{sum(map(3.array; \"one\"))}}</td></tr><tr><td style=\"padding:8px 12px;border-bottom:1px solid #eee\">Read</td><td style=\"padding:8px 12px;border-bottom:1px solid #eee;text-align:right\">{{sum(map(3.array; \"read\"))}}</td></tr><tr><td style=\"padding:8px 12px;border-bottom:1px solid #eee\">Replied</td><td style=\"padding:8px 12px;border-bottom:1px solid #eee;text-align:right\">{{sum(map(3.array; \"replied\"))}}</td></tr><tr><td style=\"padding:8px 12px;border-bottom:1px solid #eee\">Handed to your team (questions, late or taken)</td><td style=\"padding:8px 12px;border-bottom:1px solid #eee;text-align:right\">{{sum(map(3.array; \"replied\")) - sum(map(3.array; \"booked\")) - sum(map(3.array; \"declined\")) - sum(map(3.array; \"optout\"))}}</td></tr><tr><td style=\"padding:8px 12px;border-bottom:1px solid #eee\">Appointments booked</td><td style=\"padding:8px 12px;border-bottom:1px solid #eee;text-align:right\">{{sum(map(3.array; \"booked\"))}}</td></tr><tr><td style=\"padding:8px 12px;border-bottom:1px solid #eee\">Said no</td><td style=\"padding:8px 12px;border-bottom:1px solid #eee;text-align:right\">{{sum(map(3.array; \"declined\"))}}</td></tr><tr><td style=\"padding:8px 12px;border-bottom:1px solid #eee\">No reply in time</td><td style=\"padding:8px 12px;border-bottom:1px solid #eee;text-align:right\">{{sum(map(3.array; \"expired\"))}}</td></tr><tr><td style=\"padding:8px 12px;border-bottom:1px solid #eee\">Could not be delivered</td><td style=\"padding:8px 12px;border-bottom:1px solid #eee;text-align:right\">{{sum(map(3.array; \"failed\"))}}</td></tr><tr><td style=\"padding:8px 12px;border-bottom:1px solid #eee\">Opted out (honoured)</td><td style=\"padding:8px 12px;border-bottom:1px solid #eee;text-align:right\">{{sum(map(3.array; \"optout\"))}}</td></tr><tr><td style=\"padding:10px 12px\"><b>Booked production this week</b></td><td style=\"padding:10px 12px;text-align:right\"><b>{{formatNumber(sum(map(3.array; \"value\")); 0; \".\"; \",\")}}</b></td></tr></table><p style=\"color:#666;font-size:13px\">Value uses the est_value column from your own fee schedule. Attendance comes from your practice software and is added when you mark visits as attended. Open the sheet: <a href=\"https://docs.google.com/spreadsheets/d/1RzfxVL3z0NnuJXEai3hOOqAul1dRUmhTd0dMWs0LsVc\">Recovery Desk - Offers</a></p></div>"
+   },
+   "metadata": {
+    "designer": {
+     "x": 900,
+     "y": 0
+    }
+   }
+  }
+ ],
+ "metadata": {
+  "instant": false,
+  "version": 1,
+  "scenario": {
+   "roundtrips": 1,
+   "maxErrors": 3,
+   "autoCommit": true,
+   "autoCommitTriggerLast": true,
+   "sequential": false,
+   "confidential": true,
+   "dataloss": false,
+   "dlq": true,
+   "freshVariables": false
+  },
+  "designer": {
+   "orphans": []
+  }
+ }
+}
