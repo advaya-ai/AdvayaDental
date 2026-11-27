@@ -1,0 +1,209 @@
+WEBVTT
+
+NOTE Captions of what is said in the film, made again of it after cuts. 6328328d
+
+REGION
+id:main
+width:100%
+lines:3
+regionanchor:50%,100%
+viewportanchor:50%,94%
+
+STYLE
+::cue { font: 500 4cqmin/1.45 ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; color: #ffffff; background: none; -webkit-text-stroke: 0.055em rgba(0,0,0,0.84); paint-order: stroke fill; text-shadow: 0em 0.05em 0.22em rgba(0,0,0,0.72); letter-spacing: 0.04em; }
+
+c1
+00:00:01.700 --> 00:00:03.277 region:main align:center
+<00:00:01.700>These <00:00:02.068>are <00:00:02.252>the <00:00:02.387>three <00:00:02.735>AI <00:00:03.016>tools
+
+c2
+00:00:03.316 --> 00:00:04.574 region:main align:center
+<00:00:03.316>that <00:00:03.480>could <00:00:03.693>make <00:00:03.925>you <00:00:04.080>cancel <00:00:04.458>your
+
+c3
+00:00:04.632 --> 00:00:06.200 region:main align:center
+<00:00:04.632>paid <00:00:05.154>AI <00:00:05.473>subscriptions.
+
+c4
+00:00:06.876 --> 00:00:08.163 region:main align:center
+<00:00:06.876>Number <00:00:07.118>three <00:00:07.331>plugs <00:00:07.621>into <00:00:07.824>the <00:00:07.950>apps
+
+c5
+00:00:08.221 --> 00:00:09.019 region:main align:center
+<00:00:08.221>you <00:00:08.347>already <00:00:08.676>use,
+
+c6
+00:00:09.218 --> 00:00:09.808 region:main align:center
+<00:00:09.218>so <00:00:09.402>stay <00:00:09.663>till
+
+c7
+00:00:09.856 --> 00:00:11.065 region:main align:center
+<00:00:09.856>the <00:00:09.982>end.
+
+c8
+00:00:11.220 --> 00:00:11.829 region:main align:center
+<00:00:11.220>Number <00:00:11.539>one.
+
+c9
+00:00:12.400 --> 00:00:13.997 region:main align:center
+<00:00:12.400>GLM <00:00:12.971>five <00:00:13.223>point <00:00:13.445>two <00:00:13.688>from <00:00:13.938>Z
+
+c10
+00:00:14.229 --> 00:00:15.738 region:main align:center
+<00:00:14.229>dot <00:00:14.635>A <00:00:15.390>I.
+
+c11
+00:00:16.658 --> 00:00:17.441 region:main align:center
+<00:00:16.658>Open <00:00:16.928>weights,
+
+c12
+00:00:17.441 --> 00:00:18.709 region:main align:center
+<00:00:17.441>one <00:00:17.663>million <00:00:17.963>token <00:00:18.273>memory.
+
+c13
+00:00:19.212 --> 00:00:20.266 region:main align:center
+<00:00:19.212>On <00:00:19.376>a <00:00:19.443>top <00:00:19.695>coding <00:00:19.986>test <00:00:20.218>it
+
+c14
+00:00:20.295 --> 00:00:21.302 region:main align:center
+<00:00:20.295>scored <00:00:20.769>eighty-one.
+
+c15
+00:00:21.727 --> 00:00:23.179 region:main align:center
+<00:00:21.727>Claude <00:00:22.008>Opus <00:00:22.298>four <00:00:22.501>point <00:00:22.714>eight <00:00:22.888>scored
+
+c16
+00:00:23.411 --> 00:00:24.020 region:main align:center
+eighty-five.
+
+c17
+00:00:24.446 --> 00:00:25.772 region:main align:center
+<00:00:24.446>But <00:00:24.601>it <00:00:24.698>costs <00:00:24.949>about <00:00:25.249>five <00:00:25.539>times
+
+c18
+00:00:25.829 --> 00:00:27.358 region:main align:center
+<00:00:25.829>less <00:00:26.110>per <00:00:26.284>token.
+
+c19
+00:00:27.510 --> 00:00:29.087 region:main align:center
+<00:00:27.510>Number <00:00:27.791>two <00:00:27.955>keeps <00:00:28.158>the <00:00:28.255>tool, <00:00:28.942>but
+
+c20
+00:00:29.135 --> 00:00:30.916 region:main align:center
+<00:00:29.135>drops <00:00:29.474>the <00:00:29.590>bill.
+
+c21
+00:00:31.270 --> 00:00:31.841 region:main align:center
+<00:00:31.270>Number <00:00:31.570>two.
+
+c22
+00:00:32.422 --> 00:00:33.341 region:main align:center
+<00:00:32.422>Free <00:00:32.644>Claude <00:00:32.905>Code.
+
+c23
+00:00:33.843 --> 00:00:35.014 region:main align:center
+<00:00:33.843>It's <00:00:34.047>a <00:00:34.134>proxy <00:00:34.521>that <00:00:34.685>runs <00:00:34.956>the
+
+c24
+00:00:35.063 --> 00:00:36.863 region:main align:center
+<00:00:35.063>Claude <00:00:35.333>Code <00:00:35.585>app <00:00:35.885>on <00:00:36.088>other <00:00:36.320>models,
+
+c25
+00:00:37.133 --> 00:00:38.168 region:main align:center
+<00:00:37.133>with <00:00:37.327>no <00:00:37.453>Anthropic <00:00:37.810>key.
+
+c26
+00:00:38.749 --> 00:00:39.997 region:main align:center
+<00:00:38.749>Use <00:00:39.020>NVIDIA's <00:00:39.417>free <00:00:39.610>tier,
+
+c27
+00:00:40.423 --> 00:00:41.516 region:main align:center
+<00:00:40.423>forty <00:00:40.713>requests <00:00:41.032>a <00:00:41.100>minute,
+
+c28
+00:00:41.883 --> 00:00:44.002 region:main align:center
+<00:00:41.883>OpenRouter's <00:00:42.532>free <00:00:42.735>models, <00:00:43.518>or <00:00:43.712>run <00:00:43.934>it
+
+c29
+00:00:44.099 --> 00:00:45.743 region:main align:center
+<00:00:44.099>fully <00:00:44.418>on <00:00:44.505>your <00:00:44.631>laptop.
+
+c30
+00:00:45.890 --> 00:00:47.496 region:main align:center
+<00:00:45.890>And <00:00:46.103>number <00:00:46.354>three <00:00:46.664>works <00:00:46.935>across <00:00:47.283>every
+
+c31
+00:00:47.544 --> 00:00:49.257 region:main align:center
+<00:00:47.544>app <00:00:47.689>you <00:00:47.815>use.
+
+c32
+00:00:49.610 --> 00:00:49.988 region:main align:center
+One.
+
+c33
+00:00:50.442 --> 00:00:52.145 region:main align:center
+<00:00:50.442>GLM <00:00:50.907>five <00:00:51.138>point <00:00:51.352>two, <00:00:51.816>for <00:00:51.980>cheap
+
+c34
+00:00:52.193 --> 00:00:52.571 region:main align:center
+coding.
+
+c35
+00:00:53.180 --> 00:00:53.499 region:main align:center
+Two.
+
+c36
+00:00:53.838 --> 00:00:55.356 region:main align:center
+<00:00:53.838>Free <00:00:54.022>Claude <00:00:54.225>Code, <00:00:54.951>for <00:00:55.096>the <00:00:55.183>same
+
+c37
+00:00:55.386 --> 00:00:56.209 region:main align:center
+<00:00:55.386>app <00:00:55.541>on <00:00:55.648>free <00:00:55.812>models.
+
+c38
+00:00:56.924 --> 00:00:57.312 region:main align:center
+Three.
+
+c39
+00:00:57.843 --> 00:00:58.462 region:main align:center
+OpenHuman.
+
+c40
+00:00:58.985 --> 00:01:00.533 region:main align:center
+<00:00:58.985>Free <00:00:59.169>and <00:00:59.256>open <00:00:59.459>source, <00:01:00.137>connects <00:01:00.456>to
+
+c41
+00:01:00.591 --> 00:01:01.849 region:main align:center
+<00:01:00.591>a <00:01:00.678>hundred <00:01:01.017>and <00:01:01.133>nineteen <00:01:01.472>apps <00:01:01.694>like
+
+c42
+00:01:01.898 --> 00:01:03.262 region:main align:center
+<00:01:01.898>Gmail, <00:01:02.527>Slack <00:01:02.788>and <00:01:02.865>Notion.
+
+c43
+00:01:03.871 --> 00:01:04.597 region:main align:center
+<00:01:03.871>It's <00:01:04.065>in <00:01:04.171>beta,
+
+c44
+00:01:05.100 --> 00:01:06.406 region:main align:center
+<00:01:05.100>so <00:01:05.293>test <00:01:05.516>it <00:01:05.613>first.
+
+c45
+00:01:06.560 --> 00:01:07.557 region:main align:center
+<00:01:06.560>All <00:01:06.831>three <00:01:07.015>links <00:01:07.276>are <00:01:07.412>in <00:01:07.498>the
+
+c46
+00:01:07.595 --> 00:01:08.021 region:main align:center
+caption.
+
+c47
+00:01:08.602 --> 00:01:09.840 region:main align:center
+<00:01:08.602>Send <00:01:08.853>this <00:01:09.037>to <00:01:09.163>the <00:01:09.269>friend <00:01:09.588>paying
+
+c48
+00:01:09.878 --> 00:01:11.958 region:main align:center
+<00:01:09.878>for <00:01:10.043>four <00:01:10.382>AI <00:01:10.643>subscriptions, <00:01:11.484>and <00:01:11.688>follow
+
+c49
+00:01:12.084 --> 00:01:13.139 region:main align:center
+<00:01:12.084>Advaya <00:01:12.568>AI.

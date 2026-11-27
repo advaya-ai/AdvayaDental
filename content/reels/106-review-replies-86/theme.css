@@ -1,0 +1,59 @@
+@font-face { font-family: "MontX"; src: url("assets/fonts/Montserrat-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "MontB"; src: url("assets/fonts/Montserrat-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "MontS"; src: url("assets/fonts/Montserrat-SemiBold.otf"); font-weight: 600; }
+
+:root {
+  --bg: #f5f6fa; --ink: #141620; --muted: #7b8396; --blue: #2f6bff; --blue-soft: #eaf0ff;
+  --yellow: #ffd84d; --yellow-soft: #fff4cc; --yellow-line: #f0c43a; --green: #1f9d68; --green-soft: #e6f6ee;
+  --card: #ffffff; --line: #dfe4ee;
+}
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: var(--bg); }
+* { box-sizing: border-box; }
+.stage { position: absolute; inset: 0; padding: 0 84px; transform-origin: 50% 40%;
+  background: radial-gradient(1200px 900px at 85% -10%, #e9eeff 0%, rgba(233,238,255,0) 60%), var(--bg); }
+
+.topbar { position: absolute; left: 84px; right: 84px; top: 150px; display: flex; justify-content: space-between; align-items: center; }
+.brand { font: 800 30px MontX; letter-spacing: 1.5px; color: var(--ink); display: flex; align-items: center; gap: 14px; }
+.brand .dot { width: 16px; height: 16px; border-radius: 4px; background: var(--blue); display: inline-block; }
+.topic { font: 700 22px MontB; letter-spacing: 2.5px; color: var(--muted); }
+.progress { position: absolute; left: 84px; right: 84px; top: 208px; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.progress .fill { height: 100%; width: 0; background: var(--blue); border-radius: 3px; }
+
+.headline { position: absolute; left: 84px; right: 84px; top: 300px; margin: 0;
+  font: 800 94px/1.12 MontX; letter-spacing: -2px; color: var(--ink); }
+.headline.hook { font-size: 104px; top: 330px; }
+.headline.rehook { font-size: 110px; top: 640px; }
+.headline .line { position: relative; display: inline-block; margin-right: 100%; white-space: nowrap; }
+.headline .inner { position: relative; display: inline-block; z-index: 1; }
+.headline .mark { position: absolute; left: -4px; right: -4px; bottom: 6px; height: 22px; background: var(--yellow);
+  border-radius: 4px; transform-origin: 0 50%; z-index: 0; }
+
+.card { position: absolute; left: 84px; right: 84px; top: 900px; background: var(--card); border-radius: 30px;
+  box-shadow: 0 30px 70px rgba(25, 35, 70, .12), 0 4px 14px rgba(25, 35, 70, .06); padding: 0 34px 34px; overflow: hidden; }
+.hookcard .card, .card.compact { top: 980px; }
+.cardbar { display: flex; justify-content: space-between; align-items: center; height: 86px; margin: 0 -34px 26px; padding: 0 34px;
+  background: #f1f4fa; border-bottom: 1px solid var(--line); }
+.dots { display: flex; gap: 10px; } .dots i { width: 13px; height: 13px; border-radius: 50%; background: #c9d0de; display: block; }
+.cardtag { font: 700 22px MontB; letter-spacing: 2.5px; color: var(--muted); }
+
+.row { display: flex; align-items: center; gap: 26px; padding: 18px 24px; border-radius: 20px; background: #f4f7fc; border: 2px solid transparent; }
+.row .icon { flex: 0 0 76px; height: 76px; border-radius: 18px; background: #fff; display: grid; place-items: center;
+  border: 2px solid var(--line); }
+.row .icon svg { width: 48px; height: 48px; stroke: var(--ink); fill: var(--ink); }
+.row .icon .num { font: 800 30px MontX; color: var(--blue); }
+.row .label { font: 700 21px MontB; letter-spacing: 2px; color: var(--muted); margin-bottom: 6px; text-transform: uppercase; }
+.row .value { font: 800 40px/1.18 MontX; color: var(--ink); letter-spacing: -.5px; }
+.row.blue { background: var(--blue-soft); border-color: #cfdcff; }
+.row.blue .icon svg { stroke: var(--blue); fill: var(--blue); }
+.row.warn { background: var(--yellow-soft); border-color: var(--yellow-line); }
+.row.warn .icon { background: var(--yellow); border-color: var(--yellow-line); }
+.row.ok { background: var(--green-soft); border-color: #bfe6d2; }
+.row.ok .icon svg { stroke: var(--green); fill: var(--green); }
+
+.conn { height: 26px; margin: 0 6px; }
+.conn svg { width: 100%; height: 100%; overflow: visible; }
+.conn line { stroke: #c3cbdb; stroke-width: 3; stroke-dasharray: 8 9; stroke-dashoffset: 800; }
+.conn circle { fill: var(--blue); }
+
+.footer { position: absolute; left: 84px; right: 84px; top: 1500px; display: flex; justify-content: space-between;
+  font: 700 20px MontB; letter-spacing: 2.5px; color: #9aa2b4; }

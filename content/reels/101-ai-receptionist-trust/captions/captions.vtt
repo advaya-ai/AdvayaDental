@@ -1,0 +1,193 @@
+WEBVTT
+
+NOTE Captions of what is said in the film, made again of it after cuts. f9c0b1c3
+
+REGION
+id:main
+width:100%
+lines:3
+regionanchor:50%,100%
+viewportanchor:50%,94%
+
+STYLE
+::cue { font: 500 4cqmin/1.45 ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; color: #ffffff; background: none; -webkit-text-stroke: 0.055em rgba(0,0,0,0.84); paint-order: stroke fill; text-shadow: 0em 0.05em 0.22em rgba(0,0,0,0.72); letter-spacing: 0.04em; }
+
+c1
+00:00:01.700 --> 00:00:04.266 region:main align:center
+<00:00:01.700>Everyone's <00:00:02.269>selling <00:00:02.873>the <00:00:03.116>AI <00:00:03.523>receptionist
+
+c2
+00:00:04.707 --> 00:00:06.123 region:main align:center
+<00:00:04.707>that <00:00:05.009>never <00:00:05.311>misses <00:00:05.647>a <00:00:05.729>call.
+
+c3
+00:00:07.075 --> 00:00:09.177 region:main align:center
+<00:00:07.075>Nobody's <00:00:07.517>telling <00:00:07.830>you <00:00:08.178>what <00:00:08.469>makes <00:00:08.770>callers
+
+c4
+00:00:09.235 --> 00:00:10.048 region:main align:center
+<00:00:09.235>hang <00:00:09.444>up <00:00:09.606>on <00:00:09.722>it.
+
+c5
+00:00:11.348 --> 00:00:13.113 region:main align:center
+<00:00:11.348>Stay <00:00:11.743>for <00:00:11.917>the <00:00:12.044>three-call <00:00:12.590>test <00:00:12.985>at
+
+c6
+00:00:13.159 --> 00:00:14.564 region:main align:center
+<00:00:13.159>the <00:00:13.298>end.
+
+c7
+00:00:14.860 --> 00:00:15.667 region:main align:center
+<00:00:14.860>In <00:00:15.092>a <00:00:15.185>2026
+
+c8
+00:00:15.998 --> 00:00:17.217 region:main align:center
+<00:00:15.998>survey <00:00:16.648>of <00:00:16.927>US
+
+c9
+00:00:17.275 --> 00:00:18.088 region:main align:center
+consumers,
+
+c10
+00:00:18.691 --> 00:00:20.247 region:main align:center
+<00:00:18.691>eighty <00:00:18.982>percent <00:00:19.365>said <00:00:19.701>they <00:00:19.910>want <00:00:20.189>an
+
+c11
+00:00:20.317 --> 00:00:22.279 region:main align:center
+<00:00:20.317>AI <00:00:20.630>receptionist <00:00:21.257>to <00:00:21.385>say <00:00:21.594>it's <00:00:21.907>AI
+
+c12
+00:00:22.325 --> 00:00:23.382 region:main align:center
+<00:00:22.325>at <00:00:22.430>the <00:00:22.534>start <00:00:22.778>of <00:00:22.859>the <00:00:22.964>call.
+
+c13
+00:00:23.893 --> 00:00:25.506 region:main align:center
+<00:00:23.893>And <00:00:24.102>receptionists <00:00:24.717>that <00:00:24.868>disclosed <00:00:25.367>it
+
+c14
+00:00:26.017 --> 00:00:29.396 region:main align:center
+<00:00:26.017>saw <00:00:26.249>about <00:00:26.482>twenty <00:00:26.865>percent <00:00:27.259>fewer <00:00:27.596>hang-ups.
+
+c15
+00:00:29.700 --> 00:00:31.418 region:main align:center
+<00:00:29.700>But <00:00:29.967>honesty <00:00:30.466>won't <00:00:30.745>save <00:00:31.035>the <00:00:31.174>call
+
+c16
+00:00:31.476 --> 00:00:33.044 region:main align:center
+<00:00:31.476>that <00:00:31.650>matters <00:00:31.999>most.
+
+c17
+00:00:33.390 --> 00:00:35.387 region:main align:center
+<00:00:33.390>Seventy <00:00:33.843>percent <00:00:34.249>are <00:00:34.435>fine <00:00:34.760>with <00:00:34.992>AI
+
+c18
+00:00:35.445 --> 00:00:37.105 region:main align:center
+<00:00:35.445>answering <00:00:35.944>hours <00:00:36.292>and <00:00:36.432>prices.
+
+c19
+00:00:37.802 --> 00:00:39.532 region:main align:center
+<00:00:37.802>Forty-five <00:00:38.359>percent <00:00:38.742>for <00:00:38.916>bookings.
+
+c20
+00:00:40.043 --> 00:00:41.877 region:main align:center
+<00:00:40.043>For <00:00:40.263>a <00:00:40.344>payment <00:00:40.925>or <00:00:41.111>a <00:00:41.180>complaint,
+
+c21
+00:00:42.156 --> 00:00:44.280 region:main align:center
+<00:00:42.156>it <00:00:42.353>drops <00:00:42.736>to <00:00:42.922>about <00:00:43.270>fifteen <00:00:43.711>percent.
+
+c22
+00:00:45.580 --> 00:00:46.846 region:main align:center
+<00:00:45.580>So <00:00:45.801>let <00:00:45.998>your <00:00:46.161>AI <00:00:46.498>take <00:00:46.765>the
+
+c23
+00:00:46.927 --> 00:00:47.821 region:main align:center
+<00:00:46.927>easy <00:00:47.276>calls.
+
+c24
+00:00:48.425 --> 00:00:50.294 region:main align:center
+<00:00:48.425>Not <00:00:48.634>the <00:00:48.762>angry <00:00:49.063>ones.
+
+c25
+00:00:50.590 --> 00:00:52.320 region:main align:center
+<00:00:50.590>So <00:00:50.811>here's <00:00:51.089>what <00:00:51.310>to <00:00:51.507>test <00:00:52.006>before
+
+c26
+00:00:52.355 --> 00:00:54.816 region:main align:center
+<00:00:52.355>it <00:00:52.471>answers <00:00:52.877>a <00:00:52.993>single <00:00:53.307>customer.
+
+c27
+00:00:55.170 --> 00:00:55.669 region:main align:center
+One.
+
+c28
+00:00:56.435 --> 00:00:57.028 region:main align:center
+<00:00:56.435>Call <00:00:56.714>it.
+
+c29
+00:00:57.689 --> 00:00:58.885 region:main align:center
+<00:00:57.689>Does <00:00:57.910>it <00:00:58.014>say <00:00:58.189>it's <00:00:58.421>AI <00:00:58.839>in
+
+c30
+00:00:58.932 --> 00:00:59.849 region:main align:center
+<00:00:58.932>the <00:00:59.048>first <00:00:59.280>sentence?
+
+c31
+00:01:00.511 --> 00:01:00.952 region:main align:center
+Two.
+
+c32
+00:01:01.602 --> 00:01:02.380 region:main align:center
+Say,
+
+c33
+00:01:02.380 --> 00:01:03.448 region:main align:center
+<00:01:02.380>I <00:01:02.496>want <00:01:02.658>a <00:01:02.740>refund, <00:01:03.297>this
+
+c34
+00:01:03.483 --> 00:01:04.330 region:main align:center
+<00:01:03.483>is <00:01:03.599>ridiculous.
+
+c35
+00:01:05.108 --> 00:01:05.956 region:main align:center
+<00:01:05.108>Does <00:01:05.340>it <00:01:05.456>hand <00:01:05.677>you <00:01:05.793>to <00:01:05.932>a
+
+c36
+00:01:06.002 --> 00:01:07.651 region:main align:center
+<00:01:06.002>human, <00:01:06.699>with <00:01:06.896>your <00:01:07.047>details?
+
+c37
+00:01:08.545 --> 00:01:09.032 region:main align:center
+Three.
+
+c38
+00:01:09.799 --> 00:01:10.727 region:main align:center
+<00:01:09.799>Try <00:01:10.054>to <00:01:10.158>give <00:01:10.344>it <00:01:10.437>a <00:01:10.518>card
+
+c39
+00:01:10.773 --> 00:01:11.226 region:main align:center
+number.
+
+c40
+00:01:11.528 --> 00:01:13.177 region:main align:center
+<00:01:11.528>It <00:01:11.679>should <00:01:11.900>refuse, <00:01:12.666>and <00:01:12.852>route <00:01:13.084>you
+
+c41
+00:01:13.258 --> 00:01:15.046 region:main align:center
+<00:01:13.258>to <00:01:13.386>a <00:01:13.467>person.
+
+c42
+00:01:15.350 --> 00:01:16.906 region:main align:center
+<00:01:15.350>Send <00:01:15.663>this <00:01:15.838>to <00:01:15.954>the <00:01:16.105>owner <00:01:16.546>about
+
+c43
+00:01:16.952 --> 00:01:17.800 region:main align:center
+<00:01:16.952>to <00:01:17.068>switch <00:01:17.359>one <00:01:17.509>on.
+
+c44
+00:01:18.403 --> 00:01:20.679 region:main align:center
+<00:01:18.403>And <00:01:18.647>follow <00:01:19.019>Advaya <00:01:19.518>AI <00:01:19.901>for <00:01:20.064>automation
+
+c45
+00:01:21.120 --> 00:01:23.198 region:main align:center
+<00:01:21.120>you <00:01:21.271>can <00:01:21.480>actually <00:01:21.910>trust <00:01:22.246>with <00:01:22.420>customers.

@@ -12,11 +12,9 @@ const CONFIG = {
   /* ---------- region (India ₹ / US $) ---------- */
   const R = {
     in: { cur: "₹", locale: "en-IN",
-      fees: { missed: 4999, recovery: 14999 },
       defaults: { mcCalls: 20, mcNew: 30, mcValue: 4000, mcRate: 20, rdList: 500, rdValue: 4000, rdRate: 4 },
       range: { mcValue: [1000, 20000, 500], rdValue: [1000, 25000, 500] } },
     us: { cur: "$", locale: "en-US",
-      fees: { missed: 249, recovery: 750 },
       defaults: { mcCalls: 20, mcNew: 30, mcValue: 400, mcRate: 20, rdList: 250, rdValue: 500, rdRate: 4 },
       range: { mcValue: [100, 3000, 50], rdValue: [150, 3000, 50] } }
   };
@@ -62,20 +60,19 @@ const CONFIG = {
     const lost = enquiries * value;
     const booked = Math.round(enquiries * rate);
     const recovered = booked * value;
-    const fee = R[region].fees.missed;
     txt("#o-mc-calls", calls); txt("#o-mc-new", Math.round(share * 100) + "%"); txt("#o-mc-value", money(value)); txt("#o-mc-rate", Math.round(rate * 100) + "%");
-    txt("#mc-lost", money(lost)); txt("#mc-booked", booked); txt("#mc-recovered", money(recovered)); txt("#mc-fee", money(fee));
-    txt("#mc-mult", (recovered / fee).toFixed(1) + "×"); txt("#mc-big", money(recovered));
-    txt("#mc-verdict", recovered / fee >= 3 ? "Comfortably pays for itself on these numbers." : recovered / fee >= 1 ? "Roughly pays for itself. Check your real missed-call count first." : "Probably not worth it at this volume. We'll say so on the audit.");
+    txt("#mc-lost", money(lost)); txt("#mc-booked", booked); txt("#mc-recovered", money(recovered));
+    txt("#mc-big", money(recovered));
+    txt("#mc-verdict", "Your free audit counts your real missed calls and comes with a quote.");
   }
   /* Recovery Desk: list × booking rate × value */
   function calcRecovery() {
     if (!$("#rd-list")) return;
     const n = +$("#rd-list").value, v = +$("#rd-value").value, rate = +$("#rd-rate").value / 100;
-    const booked = Math.round(n * rate), prod = booked * v, fee = R[region].fees.recovery;
+    const booked = Math.round(n * rate), prod = booked * v;
     txt("#o-rd-list", n.toLocaleString()); txt("#o-rd-value", money(v)); txt("#o-rd-rate", Math.round(rate * 100) + "%");
-    txt("#rd-booked", booked); txt("#rd-prod", money(prod)); txt("#rd-fee", money(fee)); txt("#rd-mult", (prod / fee).toFixed(1) + "×"); txt("#rd-big", money(prod));
-    txt("#rd-verdict", prod / fee >= 5 ? "Above our 5× guarantee line. A pilot makes sense." : prod / fee >= 2 ? "Positive, but below 5×. We'd check your list on the audit before recommending a pilot." : "Probably not worth it yet. Your list may be too small.");
+    txt("#rd-booked", booked); txt("#rd-prod", money(prod)); txt("#rd-big", money(prod));
+    txt("#rd-verdict", "Your free recovery audit measures your real list and comes with a quote.");
   }
   ["#mc-calls", "#mc-new", "#mc-value", "#mc-rate"].forEach(id => { const el = $(id); if (el) el.addEventListener("input", calcMissed); });
   ["#rd-list", "#rd-value", "#rd-rate"].forEach(id => { const el = $(id); if (el) el.addEventListener("input", calcRecovery); });

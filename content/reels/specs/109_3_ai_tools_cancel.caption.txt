@@ -1,0 +1,18 @@
+These 3 AI tools could make you cancel your paid AI subscriptions.
+
+01 / GLM-5.2 (Z.ai): open-weights coding model with a 1M-token context. Scored 81 on Terminal-Bench 2.1 vs 85 for Claude Opus 4.8, at $1.40 in / $4.40 out per 1M tokens vs $5 / $25. About 5x cheaper.
+z.ai/blog/glm-5.2
+
+02 / Free Claude Code: open-source proxy that runs the Claude Code CLI and VS Code extension on other models, no Anthropic key. NVIDIA NIM free tier (40 requests/min), OpenRouter free models, or fully local with LM Studio / llama.cpp.
+github.com/Alishahryar1/free-claude-code
+
+03 / OpenHuman (TinyHumans): free, open-source (GPL-3.0) AI agent for Mac, Windows and Linux. 119 app connections via Composio (Gmail, Slack, Notion, GitHub...), MCP servers and skills. Early beta, so test before you trust it.
+github.com/tinyhumansai/openhuman
+
+Free tools still need care: check what data you connect, and keep a human on anything customer-facing.
+
+Sources: Z.ai GLM-5.2 announcement; VentureBeat, Jun 16, 2026 (API pricing); free-claude-code README; OpenHuman GitHub README and tinyhumans.ai/openhuman.
+
+Send this to the friend paying for 4 AI subscriptions, and follow @advaya__ai for practical AI automation.
+
+#AItools #freeAItools #ClaudeCode #opensourceAI #AIautomation #AIagents #GLM #smallbusiness #productivity #AIforbusiness

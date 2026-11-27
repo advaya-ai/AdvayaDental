@@ -1,0 +1,185 @@
+{
+ "topic": "AI TOOLS / TOP 3",
+ "beats": [
+  {
+   "kind": "hook",
+   "headline": "These 3 AI tools could make you cancel your paid AI subscriptions.",
+   "tag": "#1  #2  #3",
+   "rows": [
+    [
+     "!",
+     "CLAUDE OPUS 4.8 VS GLM-5.2",
+     "$30 vs $5.80",
+     "warn"
+    ]
+   ],
+   "vo": "",
+   "hold": 1.7,
+   "footer": [
+    "PER 1M TOKENS, IN + OUT",
+    "SOURCE: VENTUREBEAT"
+   ]
+  },
+  {
+   "kind": "lockin",
+   "headline": "Three tools. Free or close to it.",
+   "tag": "AI TOOLS, NOV 2026",
+   "rows": [
+    [
+     "01",
+     "GLM-5.2",
+     "Near-Claude coding, far cheaper",
+     "blue"
+    ],
+    [
+     "02",
+     "FREE CLAUDE CODE",
+     "Claude Code on free models",
+     "blue"
+    ],
+    [
+     "03",
+     "???",
+     "The one that runs your apps",
+     "warn"
+    ]
+   ],
+   "vo": "These are the three AI tools that could make you cancel your paid AI subscriptions. Number three plugs into the apps you already use, so stay till the end.",
+   "footer": [
+    "ADVAYA AI",
+    "TOP 3 AI TOOLS"
+   ]
+  },
+  {
+   "kind": "body",
+   "headline": "#1 GLM-5.2: about 5x cheaper.",
+   "tag": "API PRICE PER 1M TOKENS",
+   "rows": [
+    [
+     "!",
+     "CLAUDE OPUS 4.8",
+     "$5 in / $25 out",
+     "warn"
+    ],
+    [
+     "✓",
+     "GLM-5.2 BY Z.AI",
+     "$1.40 in / $4.40 out",
+     "ok"
+    ],
+    [
+     "→",
+     "CODING TEST, TERMINAL-BENCH 2.1",
+     "81 vs Claude's 85",
+     "blue"
+    ]
+   ],
+   "vo": "Number one. GLM five point two from Z dot A I. Open weights, one million token memory. On a top coding test it scored eighty-one. Claude Opus four point eight scored eighty-five. But it costs about five times less per token.",
+   "footer": [
+    "SOURCE: Z.AI + VENTUREBEAT",
+    "JUNE 2026"
+   ]
+  },
+  {
+   "kind": "rehook",
+   "headline": "Number two keeps the tool, but drops the bill.",
+   "tag": "",
+   "rows": [],
+   "vo": "Number two keeps the tool, but drops the bill.",
+   "gap": 0.35
+  },
+  {
+   "kind": "body",
+   "headline": "#2 Free Claude Code.",
+   "tag": "OPEN-SOURCE PROXY ON GITHUB",
+   "rows": [
+    [
+     "≡",
+     "WHAT IT DOES",
+     "Claude Code on other models",
+     "blue"
+    ],
+    [
+     "✓",
+     "NVIDIA NIM FREE TIER",
+     "40 requests a minute",
+     "ok"
+    ],
+    [
+     "→",
+     "OR FULLY LOCAL",
+     "LM Studio, llama.cpp",
+     "blue"
+    ]
+   ],
+   "vo": "Number two. Free Claude Code. It's a proxy that runs the Claude Code app on other models, with no Anthropic key. Use NVIDIA's free tier, forty requests a minute, OpenRouter's free models, or run it fully on your laptop.",
+   "footer": [
+    "SOURCE: FREE-CLAUDE-CODE",
+    "GITHUB README"
+   ]
+  },
+  {
+   "kind": "rehook",
+   "headline": "Number three works across every app you use.",
+   "tag": "",
+   "rows": [],
+   "vo": "And number three works across every app you use.",
+   "gap": 0.35
+  },
+  {
+   "kind": "payoff",
+   "headline": "The 3 tools",
+   "tag": "SAVE THIS",
+   "rows": [
+    [
+     "01",
+     "GLM-5.2",
+     "About 5x cheaper than Opus",
+     "blue"
+    ],
+    [
+     "02",
+     "FREE CLAUDE CODE",
+     "Claude Code app, free models",
+     "blue"
+    ],
+    [
+     "03",
+     "OPENHUMAN",
+     "Free agent, 119 apps",
+     "ok"
+    ]
+   ],
+   "vo": "One. GLM five point two, for cheap coding. Two. Free Claude Code, for the same app on free models. Three. OpenHuman. Free and open source, connects to a hundred and nineteen apps like Gmail, Slack and Notion. It's in beta, so test it first.",
+   "footer": [
+    "SOURCE: OPENHUMAN GITHUB",
+    "+ TINYHUMANS.AI"
+   ]
+  },
+  {
+   "kind": "cta",
+   "headline": "Send this to the friend paying for 4 AI subscriptions.",
+   "tag": "ADVAYA AI",
+   "rows": [
+    [
+     "≡",
+     "ALL 3 LINKS",
+     "In the caption",
+     "blue"
+    ],
+    [
+     "♥",
+     "FOLLOW",
+     "@advaya__ai",
+     "ok"
+    ]
+   ],
+   "vo": "All three links are in the caption. Send this to the friend paying for four AI subscriptions, and follow Advaya AI.",
+   "footer": [
+    "@ADVAYA__AI",
+    "HIT THE FOLLOW BUTTON"
+   ],
+   "gap": 0.8
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "topic": "AI SEARCH / OPEN-NOW TEST",
+ "beats": [
+  {
+   "kind": "hook",
+   "headline": "Need a dentist tonight? 69% of AI's checked picks were closed.",
+   "tag": "AI ASSISTANT TEST",
+   "rows": [["!", "CLOSED WHEN RECOMMENDED", "170 of 248 checkable picks", "warn"]],
+   "vo": "",
+   "hold": 1.7,
+   "footer": ["SOURCE: DENTAL.ME", "NOV 2026"]
+  },
+  {
+   "kind": "lockin",
+   "headline": "10 PM. Toothache. “Who's open right now?”",
+   "tag": "SATURDAY, NOV 14",
+   "rows": [["→", "ASKED", "ChatGPT, Gemini and Claude", "blue"], ["≡", "WHERE", "50 largest US cities", "plain"]],
+   "vo": "Researchers asked ChatGPT, Gemini and Claude for a dentist open right now, on a Saturday night, in fifty cities. Stay for the three-step test at the end.",
+   "footer": ["SOURCE: DENTAL.ME", "150 AI ANSWERS"]
+  },
+  {
+   "kind": "body",
+   "headline": "A confident answer. A locked door.",
+   "tag": "CLOSED, OF CHECKABLE PICKS",
+   "rows": [["!", "ALL THREE COMBINED", "69%", "warn"], ["→", "CHATGPT", "43%", "blue"], ["→", "CLAUDE", "54%", "blue"], ["→", "GEMINI (OFTEN WARNED OF THIS)", "97%", "plain"]],
+   "vo": "Of the picks with hours they could check, sixty-nine percent were closed. ChatGPT, forty-three percent. Claude, fifty-four. Gemini, ninety-seven, though it often warned they might be closed.",
+   "footer": ["SOURCE: DENTAL.ME, NOV 2026", "BY POSTED GOOGLE HOURS"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "And some picks were worse than closed.",
+   "tag": "",
+   "rows": [],
+   "vo": "And some picks were worse than closed.",
+   "gap": 0.35
+  },
+  {
+   "kind": "body",
+   "headline": "Some couldn't be found at all.",
+   "tag": "600 PLACES NAMED",
+   "rows": [["!", "NO MATCHING GOOGLE LISTING", "61 places", "warn"], ["!", "NAMED DENTISTS NOT IN US REGISTRY", "4 names", "warn"], ["≡", "SAID 24 HOURS, CONFIRMED OPEN", "65 of 201", "plain"]],
+   "vo": "Sixty-one places had no matching Google listing. Four named dentists weren't in the federal provider registry. And of those called open twenty-four hours, only about a third were confirmed open.",
+   "footer": ["SOURCE: DENTAL.ME, NOV 2026", "GOOGLE MAPS + NPI CHECKS"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "So what is AI telling people about you tonight?",
+   "tag": "",
+   "rows": [],
+   "vo": "So what is AI telling people about you tonight?",
+   "gap": 0.35
+  },
+  {
+   "kind": "payoff",
+   "headline": "The 3-step test for tonight",
+   "tag": "RUN IT AFTER CLOSING",
+   "rows": [["01", "ASK LIKE A CUSTOMER", "Who's open now near me?", "blue"], ["02", "MATCH YOUR HOURS", "Google, website and directories", "blue"], ["03", "CALL YOUR OWN NUMBER", "Books, or routes urgent calls", "ok"]],
+   "vo": "One. After closing, ask AI who's open near you. Two. Make your hours match on Google, your website and directories. Three. Call your own number. It should say you're closed, then book them or route urgent calls.",
+   "footer": ["PRACTICAL CHECKLIST", "ILLUSTRATIVE WORKFLOW"]
+  },
+  {
+   "kind": "cta",
+   "headline": "Send this to an owner who closes at six.",
+   "tag": "ADVAYA AI",
+   "rows": [["♥", "FOLLOW", "@advaya__ai", "blue"], ["✓", "PRACTICAL AI AUTOMATION", "Ready after hours", "ok"]],
+   "vo": "Send this to an owner who closes at six. And follow Advaya AI for automation that works after hours.",
+   "footer": ["@ADVAYA__AI", "HIT THE FOLLOW BUTTON"],
+   "gap": 0.8
+  }
+ ]
+}

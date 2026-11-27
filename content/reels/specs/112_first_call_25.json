@@ -1,0 +1,71 @@
+{
+ "topic": "VOICE AI / FIRST-CALL FIX",
+ "beats": [
+  {
+   "kind": "hook",
+   "headline": "Only 1 in 4 holiday customer calls get fixed the first time.",
+   "tag": "HOLIDAY SUPPORT",
+   "rows": [["!", "SOLVED ON THE FIRST CALL", "Only 25%", "warn"]],
+   "vo": "",
+   "hold": 1.7,
+   "footer": ["SOURCE: POLYAI SURVEY", "VIA CX DIVE, NOV 2026"]
+  },
+  {
+   "kind": "lockin",
+   "headline": "The rest call back. Or don't buy.",
+   "tag": "HOLIDAY SUPPORT 2026",
+   "rows": [["→", "SPEND 30+ MIN ON PHONE SUPPORT", "64% of consumers", "plain"], ["!", "DROPPED A PURCHASE OVER SERVICE", "Two-thirds", "warn"]],
+   "vo": "Sixty-four percent of shoppers spend over thirty minutes on phone support this season. Two-thirds have walked away from a purchase over bad service. Stay for the one-call test at the end.",
+   "footer": ["SOURCE: POLYAI SURVEY", "VIA CX DIVE, NOV 23 2026"]
+  },
+  {
+   "kind": "body",
+   "headline": "One problem. Two, three calls.",
+   "tag": "CALLS TO FIX ONE ISSUE",
+   "rows": [["✓", "FIRST CALL", "25%", "ok"], ["→", "TWO CALLS", "45%", "blue"], ["!", "THREE OR MORE", "21%", "warn"]],
+   "vo": "In a survey of over a thousand US consumers, only a quarter got their holiday problem solved on the first call. Forty-five percent needed two calls. Twenty-one percent needed three or more.",
+   "footer": ["SOURCE: POLYAI, 1,000+ US ADULTS", "VIA CX DIVE, NOV 23 2026"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "And the second call isn't the worst part.",
+   "tag": "",
+   "rows": [],
+   "vo": "And the second call isn't the worst part.",
+   "gap": 0.35
+  },
+  {
+   "kind": "body",
+   "headline": "What they dread most: repeating themselves.",
+   "tag": "WHAT CALLERS DREAD",
+   "rows": [["!", "DREAD REPEATING THEMSELVES", "Half of consumers", "warn"], ["✓", "WOULD USE VOICE AI IF NO WAIT", "About 7 in 10", "ok"]],
+   "vo": "Half say what they dread most is repeating themselves. And about seven in ten would use a voice AI instead of waiting, if it means no wait. Speed wins. But only if the details follow the caller.",
+   "footer": ["SOURCE: POLYAI (VOICE AI VENDOR)", "VIA CX DIVE"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "So call your own business today. Here's how.",
+   "tag": "",
+   "rows": [],
+   "vo": "So call your own business today. Here's exactly how.",
+   "gap": 0.35
+  },
+  {
+   "kind": "payoff",
+   "headline": "The one-call test",
+   "tag": "RUN IT TODAY",
+   "rows": [["01", "PEAK-HOUR CALL", "Answered with no hold?", "blue"], ["02", "COMMON QUESTION", "Solved on that call, no callback", "blue"], ["03", "ASK FOR A PERSON", "They already know your details", "ok"]],
+   "vo": "One. Call at your busiest hour. Does anyone, human or AI, pick up without a hold? Two. Ask your most common question. Is it solved on that one call? Three. Ask for a person. Do they already know your name and problem, or do you start over?",
+   "footer": ["PRACTICAL CHECKLIST", "ILLUSTRATIVE WORKFLOW"]
+  },
+  {
+   "kind": "cta",
+   "headline": "Send this to an owner whose phone never stops ringing.",
+   "tag": "ADVAYA AI",
+   "rows": [["♥", "FOLLOW", "@advaya__ai", "blue"], ["✓", "PRACTICAL AI AUTOMATION", "Fixed on the first call", "ok"]],
+   "vo": "Send this to an owner whose phone never stops ringing. And follow Advaya AI for automation that fixes it on the first call.",
+   "footer": ["@ADVAYA__AI", "HIT THE FOLLOW BUTTON"],
+   "gap": 0.8
+  }
+ ]
+}

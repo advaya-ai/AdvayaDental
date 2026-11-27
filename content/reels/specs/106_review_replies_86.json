@@ -1,0 +1,179 @@
+{
+ "topic": "REVIEWS / AI REPLIES",
+ "beats": [
+  {
+   "kind": "hook",
+   "headline": "86% of Google reviews are now 5 stars. That's bad news.",
+   "tag": "GOOGLE REVIEWS",
+   "rows": [
+    [
+     "!",
+     "5-STAR SHARE, 2026",
+     "86%",
+     "warn"
+    ]
+   ],
+   "vo": "",
+   "hold": 1.7,
+   "footer": [
+    "SOURCE: REVFER, NOV 2026",
+    "88,000 GOOGLE REVIEWS"
+   ]
+  },
+  {
+   "kind": "lockin",
+   "headline": "Five stars stopped standing out.",
+   "tag": "LOCAL BUSINESSES, 2019-2026",
+   "rows": [
+    [
+     "≡",
+     "5-STAR SHARE, 2019",
+     "69%",
+     "plain"
+    ],
+    [
+     "!",
+     "5-STAR SHARE, 2026",
+     "86%",
+     "warn"
+    ]
+   ],
+   "vo": "A study of eighty-eight thousand Google reviews found five-star reviews jumped from sixty-nine to eighty-six percent. When everyone's a five, stars stop selling. Your replies do. Stay for the reply test at the end.",
+   "footer": [
+    "SOURCE: REVFER, NOV 2026",
+    "400 BOSTON-AREA BUSINESSES"
+   ]
+  },
+  {
+   "kind": "body",
+   "headline": "Owners started sounding like chatbots.",
+   "tag": "AI WRITING SIGNALS",
+   "rows": [
+    [
+     "!",
+     "EM DASH IN OWNER REPLIES",
+     "0.1% → 4.2%",
+     "warn"
+    ],
+    [
+     "→",
+     "EM DASH IN CUSTOMER REVIEWS",
+     "0.2% → 2.9%",
+     "blue"
+    ],
+    [
+     "✓",
+     "CHATBOT WORDS IN REVIEWS",
+     "Almost absent",
+     "ok"
+    ]
+   ],
+   "vo": "Researchers tracked signs of AI writing, like the em dash. In owner replies, it rose from point one to four point two percent. In customer reviews, far less. A hint, not proof. But many owners now reply like a chatbot.",
+   "footer": [
+    "SOURCE: REVFER, NOV 2026",
+    "SIGNALS, NOT PROOF"
+   ]
+  },
+  {
+   "kind": "rehook",
+   "headline": "And skipping replies isn't an option either.",
+   "tag": "",
+   "rows": [],
+   "vo": "And skipping replies isn't an option either.",
+   "gap": 0.35
+  },
+  {
+   "kind": "body",
+   "headline": "Customers are watching.",
+   "tag": "CONSUMER SURVEY 2026",
+   "rows": [
+    [
+     "≡",
+     "EXPECT OWNERS TO RESPOND",
+     "89%",
+     "blue"
+    ],
+    [
+     "!",
+     "CARE ONLY ABOUT LAST 3 MONTHS",
+     "74%",
+     "warn"
+    ],
+    [
+     "!",
+     "SKIP IF UNDER 20 REVIEWS",
+     "47%",
+     "warn"
+    ]
+   ],
+   "vo": "BrightLocal found eighty-nine percent of consumers expect owners to respond. Seventy-four percent care only about reviews from the last three months. Forty-seven percent skip businesses with under twenty.",
+   "footer": [
+    "SOURCE: BRIGHTLOCAL 2026",
+    "VIA DESIGNRUSH"
+   ]
+  },
+  {
+   "kind": "rehook",
+   "headline": "So use AI for replies. Just not copy-paste.",
+   "tag": "",
+   "rows": [],
+   "vo": "So yes, use AI for replies. Just not copy-paste.",
+   "gap": 0.35
+  },
+  {
+   "kind": "payoff",
+   "headline": "The 3-line reply test",
+   "tag": "BEFORE YOU HIT REPLY",
+   "rows": [
+    [
+     "01",
+     "NAME A DETAIL",
+     "Mention what they actually praised",
+     "blue"
+    ],
+    [
+     "02",
+     "READ IT ALOUD",
+     "Brochure voice? Rewrite it",
+     "blue"
+    ],
+    [
+     "03",
+     "AI DRAFTS, YOU APPROVE",
+     "Negative reviews: always you",
+     "ok"
+    ]
+   ],
+   "vo": "One. Name one detail from their review. The haircut, the dish, the late shift. Two. Read it out loud. Sounds like a brochure? Rewrite it. Three. Let AI draft it, you approve it. The angry ones? Always you.",
+   "footer": [
+    "PRACTICAL CHECKLIST",
+    "ILLUSTRATIVE WORKFLOW"
+   ]
+  },
+  {
+   "kind": "cta",
+   "headline": "Send this to the owner whose replies all sound the same.",
+   "tag": "ADVAYA AI",
+   "rows": [
+    [
+     "♥",
+     "FOLLOW",
+     "@advaya__ai",
+     "blue"
+    ],
+    [
+     "✓",
+     "PRACTICAL AI AUTOMATION",
+     "Automation that sounds like you",
+     "ok"
+    ]
+   ],
+   "vo": "Send this to the owner whose replies all sound the same. And follow Advaya AI for automation that sounds like you.",
+   "footer": [
+    "@ADVAYA__AI",
+    "HIT THE FOLLOW BUTTON"
+   ],
+   "gap": 0.8
+  }
+ ]
+}

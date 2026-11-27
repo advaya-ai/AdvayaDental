@@ -1,0 +1,14 @@
+11% won't buy if AI says no. Is AI saying no to you?
+
+Salesforce expects AI and agents to influence $75.8B of Cyber Week sales. AI traffic to retail sites is up 104% year over year, and AI-referred shoppers are 2x as likely to convert. But 11% say they won't buy something if an AI assistant advises against it, and most shoppers abandon an AI assistant after just 2–3 mistakes.
+
+The 3-step AI veto test, before Black Friday:
+01 / Ask ChatGPT and Gemini where to buy what you sell. Are you named?
+02 / Check the price, stock and hours AI quotes. They should match your site.
+03 / Ask your own chatbot three tricky questions. Zero mistakes, or it hands off to a human.
+
+Source: Salesforce, "Record Cyber Week Expected to Deliver $75.8B in AI-Driven Sales" (Nov 19, 2026), salesforce.com/news/stories/cyber-week-ai-sales-2026; Salesforce shopper survey via diginomica (Nov 20, 2026).
+
+Follow @advaya__ai for practical AI automation that gets AI saying yes to your business.
+
+#BlackFriday #CyberWeek #AIshopping #smallbusiness #localbusiness #ecommerce #AIautomation #chatbot #AIforbusiness #shopsmall

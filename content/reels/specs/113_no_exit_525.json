@@ -1,0 +1,71 @@
+{
+ "topic": "VOICE AI / HUMAN EXIT",
+ "beats": [
+  {
+   "kind": "hook",
+   "headline": "Not an AI problem. You have a no-exit problem.",
+   "tag": "AI PHONE LINE",
+   "rows": [["!", "CALLERS WHO'D HANG UP ON AI", "31%", "warn"]],
+   "vo": "",
+   "hold": 2.2,
+   "footer": ["SOURCE: ANSWERCONNECT", "ONEPOLL SURVEY, MAY 2026"]
+  },
+  {
+   "kind": "lockin",
+   "headline": "New York City wants to fine it.",
+   "tag": "NYC PROPOSED RULE",
+   "rows": [["!", "PROPOSED FIRST FINE", "$525 per violation", "warn"], ["→", "WOULD BE REQUIRED", "One step to a human", "blue"]],
+   "vo": "New York City just proposed fines for AI customer service that traps people. They start at five hundred and twenty-five dollars. Stay for the three-step exit test at the end.",
+   "footer": ["SOURCE: NYC DCWP", "PROPOSED RULE, OCT 2026"]
+  },
+  {
+   "kind": "body",
+   "headline": "What callers do when a bot answers.",
+   "tag": "6,000 ADULTS, US/UK/CANADA",
+   "rows": [["!", "LESS LIKELY TO BECOME A CUSTOMER", "55%", "warn"], ["!", "WOULD HANG UP ON AI", "31%", "warn"], ["→", "SAY AI RARELY OR NEVER FIXES IT", "34%", "blue"]],
+   "vo": "A survey asked six thousand adults. Fifty-five percent said they're less likely to buy when AI answers, not people. Thirty-one percent would hang up. Thirty-four percent say AI support rarely or never solves the problem.",
+   "footer": ["SOURCE: ANSWERCONNECT 2026", "SELLS HUMAN RECEPTIONISTS"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "But the rule isn't aimed at the AI.",
+   "tag": "",
+   "rows": [],
+   "vo": "But the rule isn't aimed at the AI.",
+   "gap": 0.35
+  },
+  {
+   "kind": "body",
+   "headline": "It's aimed at the trap.",
+   "tag": "WHAT NYC PROPOSED",
+   "rows": [["→", "SAY IT UP FRONT", "Automated, not a human", "blue"], ["✓", "ONE-STEP EXIT", "\"Press 0\" or say \"agent\"", "ok"], ["!", "\"THE AI DID IT\"", "Not a defense", "warn"]],
+   "vo": "The proposal says: tell callers up front it's automated. Give them a one-step way to a person, like press zero. And blaming the technology is no defense. Using AI is fine. Trapping people isn't.",
+   "footer": ["SOURCE: NYC DCWP PROPOSAL", "VIA ASHURST PERKINS COIE"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "Not in New York? Your callers still want the exit.",
+   "tag": "",
+   "rows": [],
+   "vo": "Not in New York? Your callers still want the exit. Here's how to check yours.",
+   "gap": 0.35
+  },
+  {
+   "kind": "payoff",
+   "headline": "The 3-step exit test",
+   "tag": "RUN IT TODAY",
+   "rows": [["01", "FIRST 10 SECONDS", "Does it say it's automated?", "blue"], ["02", "SAY \"PERSON\"", "Human or callback time, one step", "blue"], ["03", "AFTER THE HANDOFF", "Caller never repeats the problem", "ok"]],
+   "vo": "One. Call your own line. In the first ten seconds, does it say it's automated? Two. Say, person. Do you get a human, or a callback time, in one step? Three. After the handoff, do you have to explain everything again?",
+   "footer": ["PRACTICAL CHECKLIST", "NOT LEGAL ADVICE"]
+  },
+  {
+   "kind": "cta",
+   "headline": "Send this to an owner whose AI answers the phone.",
+   "tag": "ADVAYA AI",
+   "rows": [["♥", "FOLLOW", "@advaya__ai", "blue"], ["✓", "PRACTICAL AI AUTOMATION", "Always with a human exit", "ok"]],
+   "vo": "Send this to an owner whose AI answers the phone. And follow Advaya AI for automation that always has an exit.",
+   "footer": ["@ADVAYA__AI", "HIT THE FOLLOW BUTTON"],
+   "gap": 0.8
+  }
+ ]
+}

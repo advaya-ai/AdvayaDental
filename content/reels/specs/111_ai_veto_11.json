@@ -1,0 +1,71 @@
+{
+ "topic": "AI SHOPPING / CYBER WEEK",
+ "beats": [
+  {
+   "kind": "hook",
+   "headline": "11% won't buy if AI says no. Is AI saying no to you?",
+   "tag": "AI SHOPPING ASSISTANT",
+   "rows": [["!", "WON'T BUY IF AI ADVISES AGAINST", "11% of shoppers", "warn"]],
+   "vo": "",
+   "hold": 1.7,
+   "footer": ["SOURCE: SALESFORCE", "NOV 2026"]
+  },
+  {
+   "kind": "lockin",
+   "headline": "This Cyber Week, AI is the new front door.",
+   "tag": "CYBER WEEK 2026",
+   "rows": [["→", "START HOLIDAY SHOPPING WITH AI", "1 in 5 shoppers", "blue"], ["✓", "TRUST WHAT AI RECOMMENDS", "74%", "plain"]],
+   "vo": "This Cyber Week, one in five shoppers start with AI, and seventy-four percent trust what it recommends. Stay for the three-step test at the end.",
+   "footer": ["SOURCE: SALESFORCE", "CYBER WEEK PREDICTIONS"]
+  },
+  {
+   "kind": "body",
+   "headline": "AI shoppers buy more. If AI sends them.",
+   "tag": "AI-REFERRED TRAFFIC",
+   "rows": [["↑", "AI TRAFFIC TO RETAIL SITES", "+104% year over year", "blue"], ["✓", "AI REFERRALS VS TYPICAL SHOPPERS", "2x as likely to convert", "ok"], ["!", "WON'T BUY IF AI SAYS NO", "11%", "warn"]],
+   "vo": "AI traffic to retail sites is up a hundred and four percent. Those shoppers are twice as likely to buy. But eleven percent won't buy at all if AI tells them not to. That's a veto.",
+   "footer": ["SOURCE: SALESFORCE, NOV 19 2026", "SHOPPING INDEX + SURVEY"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "And the veto usually starts with one wrong number.",
+   "tag": "",
+   "rows": [],
+   "vo": "And the veto usually starts with one wrong number.",
+   "gap": 0.35
+  },
+  {
+   "kind": "body",
+   "headline": "Two or three mistakes. Then they're gone.",
+   "tag": "SHOPPING WITH AI",
+   "rows": [["!", "ABANDON AN AI ASSISTANT AFTER", "Just 2–3 mistakes", "warn"], ["!", "BIGGEST ISSUE AT CHECKOUT", "Pricing", "warn"], ["≡", "AGENT USERS WITH NO MAJOR ERRORS", "Only 29%", "plain"]],
+   "vo": "Most shoppers abandon an AI assistant after just two or three mistakes. Salesforce says pricing is one of the biggest problems at checkout. And only twenty-nine percent of agent shoppers had no major errors.",
+   "footer": ["SOURCE: SALESFORCE", "VIA DIGINOMICA, NOV 20 2026"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "So check what AI says about you before Friday.",
+   "tag": "",
+   "rows": [],
+   "vo": "So check what AI says about you before Friday.",
+   "gap": 0.35
+  },
+  {
+   "kind": "payoff",
+   "headline": "The 3-step AI veto test",
+   "tag": "RUN IT BEFORE FRIDAY",
+   "rows": [["01", "ASK LIKE A SHOPPER", "“Best place near me for…?”", "blue"], ["02", "CHECK THE NUMBERS", "Price, stock, hours match your site", "blue"], ["03", "TEST YOUR OWN BOT", "Three tricky questions, zero mistakes", "ok"]],
+   "vo": "One. Ask ChatGPT and Gemini where to buy what you sell. Are you named? Two. Check the price, stock and hours it quotes. Do they match your site? Three. Ask your own chatbot three tricky questions. Zero mistakes, or a human takes over.",
+   "footer": ["PRACTICAL CHECKLIST", "ILLUSTRATIVE WORKFLOW"]
+  },
+  {
+   "kind": "cta",
+   "headline": "Send this to a shop owner before Black Friday.",
+   "tag": "ADVAYA AI",
+   "rows": [["♥", "FOLLOW", "@advaya__ai", "blue"], ["✓", "PRACTICAL AI AUTOMATION", "Make AI say yes to you", "ok"]],
+   "vo": "Send this to a shop owner before Black Friday. And follow Advaya AI for automation that gets AI saying yes to you.",
+   "footer": ["@ADVAYA__AI", "HIT THE FOLLOW BUTTON"],
+   "gap": 0.8
+  }
+ ]
+}

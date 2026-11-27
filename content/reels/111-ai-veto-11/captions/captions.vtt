@@ -1,0 +1,193 @@
+WEBVTT
+
+NOTE Captions of what is said in the film, made again of it after cuts. 79d63582
+
+REGION
+id:main
+width:100%
+lines:3
+regionanchor:50%,100%
+viewportanchor:50%,94%
+
+STYLE
+::cue { font: 500 4cqmin/1.45 ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; color: #ffffff; background: none; -webkit-text-stroke: 0.055em rgba(0,0,0,0.84); paint-order: stroke fill; text-shadow: 0em 0.05em 0.22em rgba(0,0,0,0.72); letter-spacing: 0.04em; }
+
+c1
+00:00:01.700 --> 00:00:03.180 region:main align:center
+<00:00:01.700>This <00:00:01.952>Cyber <00:00:02.261>Week, <00:00:02.668>one <00:00:02.900>in <00:00:03.006>five
+
+c2
+00:00:03.200 --> 00:00:04.171 region:main align:center
+<00:00:03.200>shoppers <00:00:03.509>start <00:00:03.742>with <00:00:03.887>AI,
+
+c3
+00:00:04.544 --> 00:00:05.260 region:main align:center
+<00:00:04.544>and <00:00:04.738>seventy-four
+
+c4
+00:00:05.309 --> 00:00:06.944 region:main align:center
+<00:00:05.309>percent <00:00:05.667>trust <00:00:06.083>what <00:00:06.257>it <00:00:06.344>recommends.
+
+c5
+00:00:07.738 --> 00:00:09.025 region:main align:center
+<00:00:07.738>Stay <00:00:07.998>for <00:00:08.124>the <00:00:08.240>three-step <00:00:08.714>test <00:00:08.966>at
+
+c6
+00:00:09.053 --> 00:00:10.291 region:main align:center
+<00:00:09.053>the <00:00:09.169>end.
+
+c7
+00:00:10.440 --> 00:00:11.988 region:main align:center
+<00:00:10.440>AI <00:00:10.788>traffic <00:00:11.127>to <00:00:11.243>retail <00:00:11.543>sites <00:00:11.882>is
+
+c8
+00:00:12.046 --> 00:00:13.546 region:main align:center
+<00:00:12.046>up <00:00:12.259>a <00:00:12.423>hundred <00:00:12.713>and <00:00:12.830>four <00:00:13.043>percent.
+
+c9
+00:00:14.339 --> 00:00:15.771 region:main align:center
+<00:00:14.339>Those <00:00:14.581>shoppers <00:00:14.910>are <00:00:15.074>twice <00:00:15.403>as <00:00:15.519>likely
+
+c10
+00:00:15.810 --> 00:00:16.264 region:main align:center
+<00:00:15.810>to <00:00:15.916>buy.
+
+c11
+00:00:17.058 --> 00:00:18.674 region:main align:center
+<00:00:17.058>But <00:00:17.261>eleven <00:00:17.609>percent <00:00:18.054>won't <00:00:18.335>buy <00:00:18.587>at
+
+c12
+00:00:18.741 --> 00:00:18.993 region:main align:center
+all
+
+c13
+00:00:19.360 --> 00:00:20.860 region:main align:center
+<00:00:19.360>if <00:00:19.544>AI <00:00:19.825>tells <00:00:20.048>them <00:00:20.279>not <00:00:20.522>to.
+
+c14
+00:00:21.788 --> 00:00:23.172 region:main align:center
+<00:00:21.788>That's <00:00:22.069>a <00:00:22.147>veto.
+
+c15
+00:00:23.320 --> 00:00:24.655 region:main align:center
+<00:00:23.320>And <00:00:23.533>the <00:00:23.649>veto <00:00:23.978>usually <00:00:24.298>starts
+
+c16
+00:00:24.974 --> 00:00:26.532 region:main align:center
+<00:00:24.974>with <00:00:25.197>one <00:00:25.371>wrong <00:00:25.574>number.
+
+c17
+00:00:26.880 --> 00:00:29.057 region:main align:center
+<00:00:26.880>Most <00:00:27.190>shoppers <00:00:27.548>abandon <00:00:27.983>an <00:00:28.244>AI <00:00:28.554>assistant
+
+c18
+00:00:29.424 --> 00:00:30.924 region:main align:center
+<00:00:29.424>after <00:00:29.715>just <00:00:29.898>two <00:00:30.063>or <00:00:30.141>three <00:00:30.295>mistakes.
+
+c19
+00:00:31.428 --> 00:00:32.211 region:main align:center
+<00:00:31.428>Salesforce <00:00:31.921>says
+
+c20
+00:00:32.578 --> 00:00:33.711 region:main align:center
+<00:00:32.578>pricing <00:00:32.975>is <00:00:33.082>one <00:00:33.188>of <00:00:33.275>the <00:00:33.411>biggest
+
+c21
+00:00:33.749 --> 00:00:34.697 region:main align:center
+<00:00:33.749>problems <00:00:34.108>at <00:00:34.194>checkout.
+
+c22
+00:00:35.375 --> 00:00:37.000 region:main align:center
+<00:00:35.375>And <00:00:35.588>only <00:00:35.839>twenty-nine <00:00:36.303>percent <00:00:36.623>of <00:00:36.739>agent
+
+c23
+00:00:37.019 --> 00:00:39.728 region:main align:center
+<00:00:37.019>shoppers <00:00:37.387>had <00:00:37.609>no <00:00:37.803>major <00:00:38.093>errors.
+
+c24
+00:00:39.880 --> 00:00:41.148 region:main align:center
+<00:00:39.880>So <00:00:40.073>check <00:00:40.315>what <00:00:40.499>AI <00:00:40.770>says <00:00:40.954>about
+
+c25
+00:00:41.177 --> 00:00:42.938 region:main align:center
+<00:00:41.177>you <00:00:41.293>before <00:00:41.534>Friday.
+
+c26
+00:00:43.290 --> 00:00:43.677 region:main align:center
+One.
+
+c27
+00:00:44.354 --> 00:00:46.086 region:main align:center
+<00:00:44.354>Ask <00:00:44.741>ChatGPT <00:00:45.303>and <00:00:45.399>Gemini <00:00:45.825>where <00:00:46.028>to
+
+c28
+00:00:46.134 --> 00:00:46.889 region:main align:center
+<00:00:46.134>buy <00:00:46.299>what <00:00:46.444>you <00:00:46.551>sell.
+
+c29
+00:00:47.470 --> 00:00:48.118 region:main align:center
+<00:00:47.470>Are <00:00:47.643>you <00:00:47.750>named?
+
+c30
+00:00:48.911 --> 00:00:49.269 region:main align:center
+Two.
+
+c31
+00:00:49.947 --> 00:00:50.837 region:main align:center
+<00:00:49.947>Check <00:00:50.208>the <00:00:50.323>price,
+
+c32
+00:00:50.837 --> 00:00:51.679 region:main align:center
+<00:00:50.837>stock <00:00:51.214>and <00:00:51.408>hours
+
+c33
+00:00:51.708 --> 00:00:52.279 region:main align:center
+<00:00:51.708>it <00:00:51.813>quotes.
+
+c34
+00:00:52.423 --> 00:00:53.506 region:main align:center
+<00:00:52.423>Do <00:00:52.568>they <00:00:52.723>match <00:00:52.946>your <00:00:53.072>site?
+
+c35
+00:00:54.184 --> 00:00:54.513 region:main align:center
+Three.
+
+c36
+00:00:55.093 --> 00:00:56.574 region:main align:center
+<00:00:55.093>Ask <00:00:55.355>your <00:00:55.481>own <00:00:55.597>chatbot <00:00:56.032>three <00:00:56.333>tricky
+
+c37
+00:00:56.613 --> 00:00:57.165 region:main align:center
+questions.
+
+c38
+00:00:57.435 --> 00:00:58.161 region:main align:center
+<00:00:57.435>Zero <00:00:57.735>mistakes,
+
+c39
+00:00:58.161 --> 00:00:59.013 region:main align:center
+<00:00:58.161>or <00:00:58.354>a <00:00:58.519>human <00:00:58.838>takes
+
+c40
+00:00:59.051 --> 00:01:00.318 region:main align:center
+over.
+
+c41
+00:01:00.470 --> 00:01:01.524 region:main align:center
+<00:01:00.470>Send <00:01:00.741>this <00:01:00.896>to <00:01:01.022>a <00:01:01.089>shop <00:01:01.331>owner
+
+c42
+00:01:01.583 --> 00:01:02.406 region:main align:center
+<00:01:01.583>before <00:01:01.815>Black <00:01:01.989>Friday.
+
+c43
+00:01:03.198 --> 00:01:05.366 region:main align:center
+<00:01:03.198>And <00:01:03.402>follow <00:01:03.788>Advaya <00:01:04.292>AI <00:01:04.630>for <00:01:04.795>automation
+
+c44
+00:01:05.637 --> 00:01:07.165 region:main align:center
+<00:01:05.637>that <00:01:05.840>gets <00:01:06.101>AI <00:01:06.565>saying <00:01:06.875>yes <00:01:07.107>to
+
+c45
+00:01:07.223 --> 00:01:07.629 region:main align:center
+you.

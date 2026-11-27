@@ -1,0 +1,91 @@
+{
+ "topic": "AI AGENTS / SCOREBOARD",
+ "beats": [
+  {
+   "kind": "hook",
+   "headline": "73% of brands never check if their AI agent books anyone.",
+   "tag": "AI AGENT REPORT",
+   "rows": [
+    ["!", "NOT MEASURED ON SALES", "73%", "warn"]
+   ],
+   "vo": "",
+   "hold": 1.7,
+   "footer": ["SOURCE: INVOCA, NOV 2026", "451 B2C MARKETING LEADERS"]
+  },
+  {
+   "kind": "lockin",
+   "headline": "Busy isn't the same as booked.",
+   "tag": "BROKEN FUNNEL REPORT 2026",
+   "rows": [
+    ["≡", "CONVERSATIONS HANDLED", "Tracked", "plain"],
+    ["!", "BOOKINGS FROM THOSE CHATS", "Unknown", "warn"]
+   ],
+   "vo": "Your AI agent answers every chat and every call. Looks great on the dashboard. But does it book anyone? Most brands can't tell you. Stay for the three-number scoreboard at the end.",
+   "footer": ["SOURCE: INVOCA, NOV 2026", "BROKEN FUNNEL REPORT"]
+  },
+  {
+   "kind": "body",
+   "headline": "They count chats, not customers.",
+   "tag": "MARKETERS USING AI AGENTS",
+   "rows": [
+    ["!", "NOT MEASURED ON REVENUE OR BOOKINGS", "73%", "warn"],
+    ["!", "CAN'T TRACK AI LEAD TO A SALE", "74%", "warn"],
+    ["→", "SALES AS THE MAIN KPI", "Only 27%", "blue"]
+   ],
+   "vo": "Invoca surveyed four hundred fifty-one marketing leaders. Seventy-three percent don't measure their AI agents on revenue, bookings or conversions. Seventy-four percent can't tell if an AI-handled lead ever became a sale.",
+   "footer": ["SOURCE: INVOCA, NOV 2026", "VIA PCT ONLINE"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "And when the AI gets it wrong, guess who gets blamed.",
+   "tag": "",
+   "rows": [],
+   "vo": "And when the AI gets it wrong, guess who gets blamed.",
+   "gap": 0.35
+  },
+  {
+   "kind": "body",
+   "headline": "Not the vendor. You.",
+   "tag": "WHEN A BRAND'S AI FAILS",
+   "rows": [
+    ["!", "BLAME THE BRAND ALONE", "38%", "warn"],
+    ["≡", "BLAME BOTH EQUALLY", "30%", "plain"],
+    ["→", "BLAME THE AI TECHNOLOGY", "14%", "blue"]
+   ],
+   "vo": "In Invoca's consumer survey, thirty-eight percent blame the brand alone. Just fourteen percent blame the technology. Add those who blame both, and about two in three pin a bad AI experience on the business.",
+   "footer": ["SOURCE: INVOCA B2C BUYER", "EXPERIENCE REPORT 2026"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "So stop asking if it's busy. Ask if it books.",
+   "tag": "",
+   "rows": [],
+   "vo": "So stop asking if it's busy. Ask if it books.",
+   "gap": 0.35
+  },
+  {
+   "kind": "payoff",
+   "headline": "The 3-number AI scoreboard",
+   "tag": "CHECK IT EVERY WEEK",
+   "rows": [
+    ["01", "BOOKINGS, NOT CHATS", "Count appointments it created", "blue"],
+    ["02", "TAG EVERY AI LEAD", "Its own booking link or number", "blue"],
+    ["03", "READ 5 THAT DIDN'T BOOK", "Fix the reason it lost them", "ok"]
+   ],
+   "vo": "One. Count bookings, not chats. Two. Give the AI its own booking link or number, so every lead it touches is tagged. Three. Every week, read five conversations that didn't book, and fix why.",
+   "footer": ["PRACTICAL CHECKLIST", "ILLUSTRATIVE WORKFLOW"]
+  },
+  {
+   "kind": "cta",
+   "headline": "Send this to the owner who loves their AI dashboard.",
+   "tag": "ADVAYA AI",
+   "rows": [
+    ["♥", "FOLLOW", "@advaya__ai", "blue"],
+    ["✓", "PRACTICAL AI AUTOMATION", "Measured in bookings", "ok"]
+   ],
+   "vo": "Send this to the owner who loves their AI dashboard. And follow Advaya AI for automation you can measure in bookings.",
+   "footer": ["@ADVAYA__AI", "HIT THE FOLLOW BUTTON"],
+   "gap": 0.8
+  }
+ ]
+}

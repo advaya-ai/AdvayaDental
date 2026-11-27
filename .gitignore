@@ -9,6 +9,11 @@
 __pycache__/
 *.pyc
 
+# Reel builds: renders, generated audio, tool caches
+content/reels/*/*.mp4
+content/reels/*/assets/
+content/reels/*/.film/
+
 # Instagram automation runtime state
 automations/instagram/inbox/
 automations/instagram/posted/

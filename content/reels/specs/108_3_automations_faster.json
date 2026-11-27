@@ -1,0 +1,92 @@
+{
+ "topic": "AI AUTOMATION / TOP 3",
+ "beats": [
+  {
+   "kind": "hook",
+   "headline": "These 3 AI automations stop customers leaving for a faster competitor.",
+   "tag": "#1  #2  #3",
+   "rows": [
+    ["!", "WILL SWITCH TO A FASTER BRAND", "Nearly 80%", "warn"]
+   ],
+   "vo": "",
+   "hold": 1.7,
+   "footer": ["SOURCE: INVOCA 2026", "B2C BUYER EXPERIENCE REPORT"]
+  },
+  {
+   "kind": "lockin",
+   "headline": "Three automations. Set up once. Run all day.",
+   "tag": "FOR LOCAL BUSINESSES",
+   "rows": [
+    ["01", "INSTANT REPLY", "Every form, in seconds", "blue"],
+    ["02", "AI ANSWERS CALLS", "No hold, no voicemail", "blue"],
+    ["03", "???", "The one most owners skip", "warn"]
+   ],
+   "vo": "These are the three AI automations that stop customers leaving for a faster competitor. Number three is the one most owners never set up, so stay till the end.",
+   "footer": ["ADVAYA AI", "TOP 3 AUTOMATIONS"]
+  },
+  {
+   "kind": "body",
+   "headline": "#1 Instant reply to every form.",
+   "tag": "HOW FAST BUYERS EXPECT A REPLY",
+   "rows": [
+    ["≡", "EXPECT A REPLY WITHIN 1 HOUR", "Nearly 60%", "blue"],
+    ["!", "ACTUALLY GET ONE THAT FAST", "36%", "warn"],
+    ["!", "SWITCH TO A FASTER COMPETITOR", "Nearly 80%", "warn"]
+   ],
+   "vo": "Number one. Instant reply. Nearly sixty percent of buyers expect a reply within an hour of filling your form. Only thirty-six percent get one. And nearly eighty percent will switch to whoever answers first.",
+   "footer": ["SOURCE: INVOCA 2026", "B2C BUYER EXPERIENCE REPORT"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "Number two fixes the calls you're losing right now.",
+   "tag": "",
+   "rows": [],
+   "vo": "Number two fixes the calls you're losing right now.",
+   "gap": 0.35
+  },
+  {
+   "kind": "body",
+   "headline": "#2 An AI that answers every call.",
+   "tag": "BUYERS WHO HUNG UP ON HOLD",
+   "rows": [
+    ["≡", "HUNG UP ON HOLD, 2025 REPORT", "50%", "plain"],
+    ["!", "HUNG UP ON HOLD, 2026 REPORT", "75%", "warn"],
+    ["→", "PREFER TO CALL WHEN THEY NEED HELP", "41%", "blue"]
+   ],
+   "vo": "Number two. An AI that picks up every call. No hold music. Three in four buyers have hung up after waiting on hold, up from half in last year's report. And the phone is still the top way people ask for help.",
+   "footer": ["SOURCE: INVOCA 2026", "B2C BUYER EXPERIENCE REPORT"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "Number three is the one most owners skip.",
+   "tag": "",
+   "rows": [],
+   "vo": "And number three is the one most owners skip.",
+   "gap": 0.35
+  },
+  {
+   "kind": "payoff",
+   "headline": "The 3 automations",
+   "tag": "SET THEM UP IN THIS ORDER",
+   "rows": [
+    ["01", "INSTANT REPLY", "Every form answered in seconds", "blue"],
+    ["02", "AI ANSWERS CALLS", "No hold, no missed call", "blue"],
+    ["03", "HUMAN HANDOFF", "Big decisions go to a real person", "ok"]
+   ],
+   "vo": "One. Instant reply to every form. Two. AI answers every call. Three. A handoff to a real person. Ninety-eight percent say a human matters on a big purchase. So the AI books it, and you close it.",
+   "footer": ["SOURCE: INVOCA 2026", "B2C BUYER EXPERIENCE REPORT"]
+  },
+  {
+   "kind": "cta",
+   "headline": "DM us \"AUDIT\" and we'll map all 3 for your business.",
+   "tag": "ADVAYA AI",
+   "rows": [
+    ["✉", "DM THE WORD", "AUDIT", "blue"],
+    ["♥", "FOLLOW", "@advaya__ai", "ok"]
+   ],
+   "vo": "Want all three? DM us the word audit for a free audit call. And follow Advaya AI.",
+   "footer": ["@ADVAYA__AI", "DM \"AUDIT\""],
+   "gap": 0.8
+  }
+ ]
+}

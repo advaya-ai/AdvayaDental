@@ -1,0 +1,191 @@
+WEBVTT
+
+STYLE
+::cue { font-family: MontX, Montserrat, sans-serif; font-weight: 800; font-size: 46px; line-height: 1.35; color: #ffffff; background: #111318; padding: 14px 28px; border-radius: 18px; }
+::cue(:future) { color: rgba(255,255,255,.42); }
+
+00:00:02.200 --> 00:00:03.478 line:72% position:50% align:center size:92%
+Your <00:00:02.490>customers <00:00:03.061>have <00:00:03.323>a
+
+00:00:03.478 --> 00:00:04.328 line:72% position:50% align:center size:92%
+new <00:00:03.700>front <00:00:03.961>desk,
+
+00:00:04.328 --> 00:00:05.103 line:72% position:50% align:center size:92%
+and <00:00:04.542>you <00:00:04.687>don't <00:00:04.909>run
+
+00:00:05.103 --> 00:00:05.934 line:72% position:50% align:center size:92%
+it.
+
+00:00:05.934 --> 00:00:06.902 line:72% position:50% align:center size:92%
+One <00:00:06.167>in <00:00:06.293>four <00:00:06.670>now
+
+00:00:06.902 --> 00:00:07.918 line:72% position:50% align:center size:92%
+ask <00:00:07.115>their <00:00:07.308>own <00:00:07.521>AI
+
+00:00:07.918 --> 00:00:08.779 line:72% position:50% align:center size:92%
+most <00:00:08.315>or <00:00:08.508>all <00:00:08.692>of
+
+00:00:08.779 --> 00:00:09.785 line:72% position:50% align:center size:92%
+the <00:00:08.885>time.
+
+00:00:09.795 --> 00:00:10.462 line:72% position:50% align:center size:92%
+Stay <00:00:10.104>for <00:00:10.308>the
+
+00:00:10.462 --> 00:00:11.101 line:72% position:50% align:center size:92%
+three-question
+
+00:00:11.101 --> 00:00:12.749 line:72% position:50% align:center size:92%
+test <00:00:11.430>at <00:00:11.594>the <00:00:11.720>end.
+
+00:00:12.800 --> 00:00:14.242 line:72% position:50% align:center size:92%
+Eighty-one <00:00:13.264>percent <00:00:13.661>say
+
+00:00:14.242 --> 00:00:14.899 line:72% position:50% align:center size:92%
+automated
+
+00:00:14.899 --> 00:00:16.177 line:72% position:50% align:center size:92%
+support <00:00:15.277>takes <00:00:15.548>more <00:00:15.799>effort
+
+00:00:16.177 --> 00:00:17.812 line:72% position:50% align:center size:92%
+than <00:00:16.399>talking <00:00:16.806>to <00:00:16.912>people.
+
+00:00:17.996 --> 00:00:19.050 line:72% position:50% align:center size:92%
+Sixty <00:00:18.344>percent <00:00:18.634>say <00:00:18.828>being
+
+00:00:19.050 --> 00:00:20.192 line:72% position:50% align:center size:92%
+sent <00:00:19.273>to <00:00:19.379>a <00:00:19.447>chatbot
+
+00:00:20.192 --> 00:00:21.130 line:72% position:50% align:center size:92%
+feels <00:00:20.473>like <00:00:20.656>the <00:00:20.792>business
+
+00:00:21.130 --> 00:00:22.272 line:72% position:50% align:center size:92%
+doesn't <00:00:21.372>care.
+
+00:00:22.272 --> 00:00:23.123 line:72% position:50% align:center size:92%
+And <00:00:22.465>eighty-six <00:00:22.843>percent
+
+00:00:23.123 --> 00:00:24.081 line:72% position:50% align:center size:92%
+would <00:00:23.297>leave <00:00:23.752>when <00:00:23.936>it's
+
+00:00:24.081 --> 00:00:25.439 line:72% position:50% align:center size:92%
+too <00:00:24.246>much <00:00:24.439>work.
+
+00:00:25.490 --> 00:00:26.535 line:72% position:50% align:center size:92%
+But <00:00:25.674>their <00:00:25.857>AI <00:00:26.235>doesn't
+
+00:00:26.535 --> 00:00:28.067 line:72% position:50% align:center size:92%
+know <00:00:26.787>your <00:00:26.932>rules.
+
+00:00:28.320 --> 00:00:29.548 line:72% position:50% align:center size:92%
+In <00:00:28.504>another <00:00:28.803>survey,
+
+00:00:29.548 --> 00:00:31.126 line:72% position:50% align:center size:92%
+forty-four <00:00:30.062>percent <00:00:30.419>said <00:00:30.700>AI
+
+00:00:31.126 --> 00:00:31.957 line:72% position:50% align:center size:92%
+contradicted
+
+00:00:31.957 --> 00:00:33.312 line:72% position:50% align:center size:92%
+a <00:00:32.132>company's <00:00:32.548>staff <00:00:33.109>or
+
+00:00:33.312 --> 00:00:34.358 line:72% position:50% align:center size:92%
+its <00:00:33.458>policy.
+
+00:00:34.608 --> 00:00:36.089 line:72% position:50% align:center size:92%
+Thirty-six <00:00:35.151>percent <00:00:35.479>use <00:00:35.702>AI
+
+00:00:36.089 --> 00:00:37.105 line:72% position:50% align:center size:92%
+to <00:00:36.224>check <00:00:36.505>refund
+
+00:00:37.105 --> 00:00:38.759 line:72% position:50% align:center size:92%
+and <00:00:37.328>cancellation <00:00:37.859>rules.
+
+00:00:38.904 --> 00:00:39.514 line:72% position:50% align:center size:92%
+And <00:00:39.078>when <00:00:39.252>the <00:00:39.359>two
+
+00:00:39.514 --> 00:00:40.414 line:72% position:50% align:center size:92%
+disagree,
+
+00:00:40.578 --> 00:00:41.662 line:72% position:50% align:center size:92%
+they <00:00:40.763>trust <00:00:41.149>the <00:00:41.304>AI
+
+00:00:41.662 --> 00:00:42.329 line:72% position:50% align:center size:92%
+about <00:00:41.904>as <00:00:42.039>much <00:00:42.242>as
+
+00:00:42.329 --> 00:00:43.629 line:72% position:50% align:center size:92%
+your <00:00:42.455>staff.
+
+00:00:43.680 --> 00:00:44.986 line:72% position:50% align:center size:92%
+You <00:00:43.825>can't <00:00:44.009>block <00:00:44.251>it.
+
+00:00:44.986 --> 00:00:45.634 line:72% position:50% align:center size:92%
+But <00:00:45.141>you <00:00:45.237>can <00:00:45.441>feed
+
+00:00:45.634 --> 00:00:46.960 line:72% position:50% align:center size:92%
+it <00:00:45.731>the <00:00:45.847>right <00:00:46.060>answers.
+
+00:00:47.057 --> 00:00:48.811 line:72% position:50% align:center size:92%
+Here's <00:00:47.289>how.
+
+00:00:49.060 --> 00:00:49.873 line:72% position:50% align:center size:92%
+One.
+
+00:00:49.873 --> 00:00:51.518 line:72% position:50% align:center size:92%
+Ask <00:00:50.183>ChatGPT <00:00:50.753>your <00:00:50.898>refund,
+
+00:00:51.518 --> 00:00:52.649 line:72% position:50% align:center size:92%
+cancellation <00:00:52.030>and <00:00:52.214>late-fee
+
+00:00:52.649 --> 00:00:53.549 line:72% position:50% align:center size:92%
+policy.
+
+00:00:53.617 --> 00:00:54.768 line:72% position:50% align:center size:92%
+Is <00:00:53.772>it <00:00:53.868>right?
+
+00:00:54.913 --> 00:00:55.794 line:72% position:50% align:center size:92%
+Two.
+
+00:00:55.794 --> 00:00:56.462 line:72% position:50% align:center size:92%
+If <00:00:56.007>not,
+
+00:00:56.462 --> 00:00:57.507 line:72% position:50% align:center size:92%
+fix <00:00:56.645>your <00:00:56.742>website.
+
+00:00:57.507 --> 00:00:58.464 line:72% position:50% align:center size:92%
+One <00:00:57.767>clear <00:00:58.019>page <00:00:58.290>per
+
+00:00:58.464 --> 00:00:59.316 line:72% position:50% align:center size:92%
+rule.
+
+00:00:59.316 --> 00:01:00.089 line:72% position:50% align:center size:92%
+Three.
+
+00:01:00.089 --> 00:01:00.979 line:72% position:50% align:center size:92%
+Judge <00:01:00.332>your <00:01:00.486>own <00:01:00.708>bot
+
+00:01:00.979 --> 00:01:02.160 line:72% position:50% align:center size:92%
+on <00:01:01.144>problems <00:01:01.493>solved,
+
+00:01:02.160 --> 00:01:03.866 line:72% position:50% align:center size:92%
+not <00:01:02.373>chats <00:01:02.643>answered.
+
+00:01:03.920 --> 00:01:04.627 line:72% position:50% align:center size:92%
+Send <00:01:04.239>this <00:01:04.394>to <00:01:04.510>an
+
+00:01:04.627 --> 00:01:05.671 line:72% position:50% align:center size:92%
+owner <00:01:05.168>who <00:01:05.371>thinks <00:01:05.584>the
+
+00:01:05.671 --> 00:01:07.007 line:72% position:50% align:center size:92%
+chatbot <00:01:06.029>handles <00:01:06.290>it.
+
+00:01:07.007 --> 00:01:08.264 line:72% position:50% align:center size:92%
+And <00:01:07.219>follow <00:01:07.509>Advaya <00:01:07.877>AI
+
+00:01:08.264 --> 00:01:09.387 line:72% position:50% align:center size:92%
+for <00:01:08.487>automation
+
+00:01:09.609 --> 00:01:10.489 line:72% position:50% align:center size:92%
+that <00:01:09.851>actually <00:01:10.180>solves <00:01:10.403>the
+
+00:01:10.489 --> 00:01:11.102 line:72% position:50% align:center size:92%
+problem.

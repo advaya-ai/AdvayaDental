@@ -1,0 +1,189 @@
+WEBVTT
+
+NOTE Captions of what is said in the film, made again of it after cuts. dd825570
+
+REGION
+id:main
+width:100%
+lines:3
+regionanchor:50%,100%
+viewportanchor:50%,94%
+
+STYLE
+::cue { font: 500 4cqmin/1.45 ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; color: #ffffff; background: none; -webkit-text-stroke: 0.055em rgba(0,0,0,0.84); paint-order: stroke fill; text-shadow: 0em 0.05em 0.22em rgba(0,0,0,0.72); letter-spacing: 0.04em; }
+
+c1
+00:00:01.700 --> 00:00:03.497 region:main align:center
+<00:00:01.700>Researchers <00:00:02.407>asked <00:00:02.919>ChatGPT,
+
+c2
+00:00:04.003 --> 00:00:04.767 region:main align:center
+<00:00:04.003>Gemini <00:00:04.380>and <00:00:04.487>Claude
+
+c3
+00:00:04.796 --> 00:00:06.586 region:main align:center
+<00:00:04.796>for <00:00:04.951>a <00:00:05.038>dentist <00:00:05.648>open <00:00:05.977>right <00:00:06.189>now,
+
+c4
+00:00:06.953 --> 00:00:07.988 region:main align:center
+<00:00:06.953>on <00:00:07.118>a <00:00:07.205>Saturday <00:00:07.573>night,
+
+c5
+00:00:08.308 --> 00:00:09.411 region:main align:center
+<00:00:08.308>in <00:00:08.531>fifty <00:00:08.879>cities.
+
+c6
+00:00:10.204 --> 00:00:11.839 region:main align:center
+<00:00:10.204>Stay <00:00:10.494>for <00:00:10.620>the <00:00:10.727>three-step <00:00:11.163>test <00:00:11.704>at
+
+c7
+00:00:11.878 --> 00:00:13.348 region:main align:center
+<00:00:11.878>the <00:00:12.004>end.
+
+c8
+00:00:18.140 --> 00:00:19.833 region:main align:center
+<00:00:18.140>Of <00:00:18.343>the <00:00:18.450>picks <00:00:19.049>with <00:00:19.282>hours <00:00:19.727>they
+
+c9
+00:00:19.863 --> 00:00:20.531 region:main align:center
+<00:00:19.863>could <00:00:20.027>check,
+
+c10
+00:00:20.898 --> 00:00:22.349 region:main align:center
+<00:00:20.898>sixty-nine <00:00:21.410>percent <00:00:21.729>were <00:00:21.855>closed.
+
+c11
+00:00:23.026 --> 00:00:23.609 region:main align:center
+ChatGPT,
+
+c12
+00:00:24.061 --> 00:00:25.019 region:main align:center
+<00:00:24.061>forty-three <00:00:24.506>percent.
+
+c13
+00:00:25.599 --> 00:00:26.963 region:main align:center
+<00:00:25.599>Claude, <00:00:26.296>fifty-four.
+
+c14
+00:00:27.544 --> 00:00:28.127 region:main align:center
+Gemini,
+
+c15
+00:00:28.338 --> 00:00:29.083 region:main align:center
+ninety-seven,
+
+c16
+00:00:29.508 --> 00:00:30.824 region:main align:center
+<00:00:29.508>though <00:00:29.750>it <00:00:29.857>often <00:00:30.205>warned <00:00:30.524>they <00:00:30.679>might
+
+c17
+00:00:30.863 --> 00:00:32.034 region:main align:center
+<00:00:30.863>be <00:00:30.959>closed.
+
+c18
+00:00:32.180 --> 00:00:33.428 region:main align:center
+<00:00:32.180>And <00:00:32.413>some <00:00:32.635>picks <00:00:32.877>were <00:00:33.051>worse <00:00:33.312>than
+
+c19
+00:00:33.467 --> 00:00:34.386 region:main align:center
+closed.
+
+c20
+00:00:34.740 --> 00:00:36.801 region:main align:center
+<00:00:34.740>Sixty-one <00:00:35.263>places <00:00:35.649>had <00:00:35.833>no <00:00:36.094>matching <00:00:36.482>Google
+
+c21
+00:00:36.830 --> 00:00:37.284 region:main align:center
+listing.
+
+c22
+00:00:38.213 --> 00:00:39.955 region:main align:center
+<00:00:38.213>Four <00:00:38.484>named <00:00:38.726>dentists <00:00:39.433>weren't <00:00:39.781>in <00:00:39.897>the
+
+c23
+00:00:40.023 --> 00:00:41.329 region:main align:center
+<00:00:40.023>federal <00:00:40.390>provider <00:00:40.778>registry.
+
+c24
+00:00:41.832 --> 00:00:43.660 region:main align:center
+<00:00:41.832>And <00:00:42.035>of <00:00:42.180>those <00:00:42.422>called <00:00:42.848>open <00:00:43.235>twenty-four
+
+c25
+00:00:43.708 --> 00:00:44.211 region:main align:center
+hours,
+
+c26
+00:00:44.638 --> 00:00:46.341 region:main align:center
+<00:00:44.638>only <00:00:44.986>about <00:00:45.228>a <00:00:45.324>third <00:00:45.808>were <00:00:45.992>confirmed
+
+c27
+00:00:46.379 --> 00:00:47.859 region:main align:center
+open.
+
+c28
+00:00:48.400 --> 00:00:49.628 region:main align:center
+<00:00:48.400>So <00:00:48.584>what <00:00:48.738>is <00:00:48.864>AI <00:00:49.135>telling <00:00:49.397>people
+
+c29
+00:00:49.658 --> 00:00:51.341 region:main align:center
+<00:00:49.658>about <00:00:49.871>you <00:00:49.968>tonight?
+
+c30
+00:00:51.690 --> 00:00:52.058 region:main align:center
+One.
+
+c31
+00:00:52.406 --> 00:00:53.248 region:main align:center
+<00:00:52.406>After <00:00:52.696>closing,
+
+c32
+00:00:53.644 --> 00:00:55.067 region:main align:center
+<00:00:53.644>ask <00:00:53.954>all <00:00:54.177>three <00:00:54.438>who's <00:00:54.670>open <00:00:54.941>near
+
+c33
+00:00:55.125 --> 00:00:55.367 region:main align:center
+you.
+
+c34
+00:00:55.995 --> 00:00:56.343 region:main align:center
+Two.
+
+c35
+00:00:56.818 --> 00:00:58.396 region:main align:center
+<00:00:56.818>Make <00:00:57.002>your <00:00:57.118>hours <00:00:57.466>match <00:00:57.756>on <00:00:57.911>Google,
+
+c36
+00:00:58.588 --> 00:00:59.923 region:main align:center
+<00:00:58.588>your <00:00:58.733>website <00:00:59.188>and <00:00:59.314>directories.
+
+c37
+00:01:00.465 --> 00:01:00.853 region:main align:center
+Three.
+
+c38
+00:01:01.394 --> 00:01:02.255 region:main align:center
+<00:01:01.394>Call <00:01:01.607>your <00:01:01.743>own <00:01:01.917>number.
+
+c39
+00:01:03.000 --> 00:01:04.519 region:main align:center
+<00:01:03.000>It <00:01:03.145>should <00:01:03.338>say <00:01:03.493>you're <00:01:03.648>closed, <00:01:04.345>then
+
+c40
+00:01:04.616 --> 00:01:07.209 region:main align:center
+<00:01:04.616>book <00:01:04.858>them <00:01:05.158>or <00:01:05.332>route <00:01:05.690>urgent <00:01:06.019>calls.
+
+c41
+00:01:07.360 --> 00:01:08.443 region:main align:center
+<00:01:07.360>Send <00:01:07.641>this <00:01:07.786>to <00:01:07.893>an <00:01:07.998>owner <00:01:08.318>who
+
+c42
+00:01:08.492 --> 00:01:09.440 region:main align:center
+<00:01:08.492>closes <00:01:08.850>at <00:01:08.966>six.
+
+c43
+00:01:10.021 --> 00:01:12.198 region:main align:center
+<00:01:10.021>And <00:01:10.224>follow <00:01:10.582>Advaya <00:01:11.114>AI <00:01:11.472>for <00:01:11.627>automation
+
+c44
+00:01:12.517 --> 00:01:13.785 region:main align:center
+<00:01:12.517>that <00:01:12.720>works <00:01:12.953>after <00:01:13.213>hours.

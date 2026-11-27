@@ -1,0 +1,71 @@
+{
+ "topic": "AI CHATBOTS / SHADOW DESK",
+ "beats": [
+  {
+   "kind": "hook",
+   "headline": "Not a chatbot problem. Your customers ask ChatGPT instead.",
+   "tag": "YOUR SUPPORT CHAT",
+   "rows": [["!", "USED THEIR OWN AI FOR A BRAND ISSUE", "77%", "warn"]],
+   "vo": "",
+   "hold": 2.2,
+   "footer": ["SOURCE: NETCRACKER/CSG", "1,800 CONSUMERS, 2026"]
+  },
+  {
+   "kind": "lockin",
+   "headline": "Your help desk now has a middleman.",
+   "tag": "SHADOW FRONT DESK",
+   "rows": [["!", "ASK THEIR OWN AI FIRST", "1 in 4, most or all the time", "warn"], ["→", "WHAT YOU SEE OF IT", "Nothing", "blue"]],
+   "vo": "Your customers have a new front desk, and you don't run it. One in four now ask their own AI most or all of the time. Stay for the three-question test at the end.",
+   "footer": ["SOURCE: NETCRACKER/CSG", "STATE OF CX 2027 REPORT"]
+  },
+  {
+   "kind": "body",
+   "headline": "Why they skip your bot.",
+   "tag": "1,800 CONSUMERS, 3 REGIONS",
+   "rows": [["!", "BOT TAKES MORE EFFORT THAN PEOPLE", "81%", "warn"], ["!", "BOT FEELS LIKE YOU DON'T CARE", "60%", "warn"], ["→", "WOULD LEAVE OVER TOO MUCH WORK", "86%", "blue"]],
+   "vo": "Eighty-one percent say automated support takes more effort than talking to people. Sixty percent say being sent to a chatbot feels like the business doesn't care. And eighty-six percent would leave when it's too much work.",
+   "footer": ["SOURCE: NETCRACKER/CSG", "WAKEFIELD RESEARCH, 2026"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "But their AI doesn't know your rules.",
+   "tag": "",
+   "rows": [],
+   "vo": "But their AI doesn't know your rules.",
+   "gap": 0.35
+  },
+  {
+   "kind": "body",
+   "headline": "So it makes them up.",
+   "tag": "1,000 US CONSUMERS",
+   "rows": [["!", "AI CONTRADICTED A REP OR POLICY", "44%", "warn"], ["→", "USE AI ON REFUND/CANCEL RULES", "36%", "blue"], ["=", "TRUST AI VS YOUR STAFF", "About equally", "plain"]],
+   "vo": "In another survey, forty-four percent said AI contradicted a company's staff or its policy. Thirty-six percent use AI to check refund and cancellation rules. And when the two disagree, they trust the AI about as much as your staff.",
+   "footer": ["SOURCE: CAPACITY 2026", "AGENTIC CONSUMER REPORT"]
+  },
+  {
+   "kind": "rehook",
+   "headline": "You can't block it. You can feed it.",
+   "tag": "",
+   "rows": [],
+   "vo": "You can't block it. But you can feed it the right answers. Here's how.",
+   "gap": 0.35
+  },
+  {
+   "kind": "payoff",
+   "headline": "The 3-question test",
+   "tag": "RUN IT TODAY",
+   "rows": [["01", "ASK CHATGPT YOUR POLICY", "Refund, cancel, late fee", "blue"], ["02", "FIX YOUR SITE, NOT THE BOT", "One clear page per rule", "blue"], ["03", "SCORE RESOLVED, NOT ANSWERED", "Did they come back?", "ok"]],
+   "vo": "One. Ask ChatGPT your refund, cancellation and late-fee policy. Is it right? Two. If not, fix your website. One clear page per rule. Three. Judge your own bot on problems solved, not chats answered.",
+   "footer": ["PRACTICAL CHECKLIST", "ADVAYA AI"]
+  },
+  {
+   "kind": "cta",
+   "headline": "Send this to an owner who thinks the chatbot handles it.",
+   "tag": "ADVAYA AI",
+   "rows": [["♥", "FOLLOW", "@advaya__ai", "blue"], ["✓", "PRACTICAL AI AUTOMATION", "Bots that actually solve it", "ok"]],
+   "vo": "Send this to an owner who thinks the chatbot handles it. And follow Advaya AI for automation that actually solves the problem.",
+   "footer": ["@ADVAYA__AI", "HIT THE FOLLOW BUTTON"],
+   "gap": 0.8
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+Not an AI problem. You have a no-exit problem.
+
+NYC has proposed $525 fines when an AI receptionist or chatbot traps callers with no easy way to reach a person (that's the first-violation amount). And in AnswerConnect's survey of 6,000 adults, 55% said they're less likely to become a customer when AI answers instead of people, and 31% would hang up.
+
+You don't have to ditch your AI. You just need an exit. Run the 3-step exit test today:
+01 / Call your own line. In the first 10 seconds, does it say it's automated?
+02 / Say "person." Do you get a human, or a callback time, in one step?
+03 / After the handoff, do you have to explain everything again? You shouldn't.
+
+Source: NYC Department of Consumer and Worker Protection, proposed rule on automated customer service (Oct 20, 2026), nyc.gov/site/dca/news/072-26; Ashurst Perkins Coie summary (Nov 11, 2026); AnswerConnect 2026 AI Customer Experience Survey by OnePoll, May 2026 (AnswerConnect sells human receptionists), via PR Newswire, Nov 19, 2026. Proposed rule, not final. Not legal advice.
+
+Follow @advaya__ai for practical AI automation that always has a human exit.
+
+#AIreceptionist #voiceAI #customerservice #smallbusiness #AIautomation

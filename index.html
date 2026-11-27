@@ -106,7 +106,7 @@
      "name": "Which system should we start with?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Most clinics start with the Missed Call Manager because it is cheap, quick to set up, and shows within two weeks how many patients you were losing. Clinics with no one free to answer the phone go straight to the AI Receptionist. Established clinics with a long unscheduled-treatment list get the fastest return from the Recovery Desk."
+      "text": "Most clinics start with the Missed Call Manager because it is the quickest to set up and shows within two weeks how many patients you were losing. Clinics with no one free to answer the phone go straight to the AI Receptionist. Established clinics with a long unscheduled-treatment list get the fastest return from the Recovery Desk."
      }
     },
     {
@@ -168,7 +168,7 @@
       <a href="/ai-receptionist">AI Receptionist</a>
       <a href="/missed-call-manager">Missed Calls</a>
       <a href="/recovery-desk">Recovery Desk</a>
-      <a href="/#pricing">Pricing</a>
+      <a href="/#audit">Contact</a>
       <a href="/patient-data">Patient Data</a>
       <a href="/#audit" class="btn sm">Book Free Audit</a>
     </nav>
@@ -201,7 +201,7 @@
         <h3>AI Receptionist</h3>
         <p class="muted">Answers calls and WhatsApp 24/7, books appointments, and hands anything it isn't allowed to answer to your team.</p>
         <ul><li>Trained only on your clinic's policies</li><li>Books into Google Sheets or your CRM</li><li>Local dashboard app for the front desk</li></ul>
-        <p class="from"><span data-region="in">From ₹12,999/mo</span><span data-region="us" hidden>From $549/mo</span></p>
+        <p class="from"><a href="/#audit">Contact us for pricing</a></p>
         <a class="btn blue" href="/ai-receptionist">Explore the receptionist</a>
       </article>
       <article class="card offer">
@@ -210,7 +210,7 @@
         <h3>Missed Call Manager</h3>
         <p class="muted">Every missed call gets a WhatsApp or SMS within a minute and lands in a ranked callback list, so no new patient gives up and calls the next clinic.</p>
         <ul><li>Keeps your existing number</li><li>New-patient calls flagged first</li><li>Daily summary to the doctor</li></ul>
-        <p class="from"><span data-region="in">From ₹4,999/mo</span><span data-region="us" hidden>From $249/mo</span></p>
+        <p class="from"><a href="/#audit">Contact us for pricing</a></p>
         <a class="btn ghost" href="/missed-call-manager">Explore missed calls</a>
       </article>
       <article class="card offer">
@@ -219,7 +219,7 @@
         <h3>Recovery Desk</h3>
         <p class="muted">Works the list of patients with diagnosed-but-unbooked treatment and overdue check-ups, and reports booked production every Monday.</p>
         <ul><li>No bot on your main line</li><li>Three polite touches, then stop</li><li>30-day pilot before you pay a fee</li></ul>
-        <p class="from"><span data-region="in">From ₹9,999/mo</span><span data-region="us" hidden>From $750/mo</span></p>
+        <p class="from"><a href="/#audit">Contact us for pricing</a></p>
         <a class="btn ghost" href="/recovery-desk">Explore recovery</a>
       </article>
     </div>
@@ -300,8 +300,6 @@
           <dt>New-patient value at risk / month</dt><dd id="mc-lost">₹1,03,920</dd>
           <dt>Bookings recovered</dt><dd id="mc-booked">5</dd>
           <dt>Value recovered</dt><dd id="mc-recovered">₹20,000</dd>
-          <dt>Missed Call Manager fee</dt><dd id="mc-fee">₹4,999</dd>
-          <dt>Return on fee</dt><dd id="mc-mult">4.0×</dd>
         </dl>
         <p class="verdict" id="mc-verdict"></p>
       </div>
@@ -320,8 +318,6 @@
         <dl>
           <dt>Appointments booked</dt><dd id="rd-booked">20</dd>
           <dt>Booked production</dt><dd id="rd-prod">₹80,000</dd>
-          <dt>Recovery Desk fee</dt><dd id="rd-fee">₹14,999</dd>
-          <dt>Return on fee</dt><dd id="rd-mult">5.3×</dd>
         </dl>
         <p class="verdict" id="rd-verdict"></p>
       </div>
@@ -345,86 +341,17 @@
 <section id="pricing" class="band" aria-labelledby="price-h">
   <div class="wrap">
     <span class="eyebrow">Pricing</span>
-    <h2 id="price-h">Flat monthly fees. No percentage of your revenue.</h2>
-    <p class="lede">Start with one system or run all three. Usage (call minutes, WhatsApp/SMS messages, phone numbers) is billed at cost, and we show you the rate card before you sign.</p>
-    <div style="margin:24px 0 28px">
-      <div class="tabs" role="group" aria-label="Region">
-        <button type="button" data-region-btn="in" aria-pressed="true">India (₹)</button>
-        <button type="button" data-region-btn="us" aria-pressed="false">US ($)</button>
-      </div>
+    <h2 id="price-h">Pricing built around your clinic</h2>
+    <p class="lede">Every clinic is different: call volume, chairs, locations and the software you already use. Tell us about yours and we'll send a clear quote after your free audit call. No percentage of your revenue.</p>
+    <div class="cta-row" style="margin-top:22px">
+      <a class="btn blue" href="#audit">Contact us for pricing</a>
     </div>
-
-    <div class="grid g3" data-region="in">
-      <article class="card price">
-        <span class="tag green" style="align-self:flex-start">Start here</span>
-        <h3 style="margin-top:14px">Missed Call Manager</h3>
-        <div class="amt">₹4,999 <span>/ month</span></div>
-        <p class="setup">Setup ₹5,000 · one clinic number</p>
-        <ul><li>WhatsApp text-back within a minute of every missed call</li><li>Callback queue ranked by new vs existing patient</li><li>Daily summary to the doctor</li><li>Works with your existing number</li></ul>
-        <a class="btn ghost" href="/missed-call-manager">See how it works</a>
-      </article>
-      <article class="card price featured">
-        <span class="tag" style="align-self:flex-start">Most complete</span>
-        <h3 style="margin-top:14px">AI Receptionist</h3>
-        <div class="amt">₹12,999 <span>/ month</span></div>
-        <p class="setup">Setup ₹25,000 · includes knowledge base + dashboard app</p>
-        <ul><li>Answers calls and WhatsApp 24/7 from your clinic's policies</li><li>Books into Google Sheets or your CRM</li><li>Hands anything else to your team</li><li>Local dashboard app for your front desk</li></ul>
-        <a class="btn blue" href="/ai-receptionist">See the receptionist</a>
-      </article>
-      <article class="card price">
-        <span class="tag amber" style="align-self:flex-start">5× guarantee</span>
-        <h3 style="margin-top:14px">Recovery Desk</h3>
-        <div class="amt">₹9,999 <span>/ month</span></div>
-        <p class="setup">₹14,999 for 3+ chairs · setup ₹15,000, waived after pilot</p>
-        <ul><li>Works your unscheduled-treatment and overdue-recall lists</li><li>WhatsApp follow-up + one callback</li><li>Monday report of booked production</li><li>30-day pilot first</li></ul>
-        <a class="btn ghost" href="/recovery-desk">See the Recovery Desk</a>
-      </article>
-    </div>
-    <div class="bundle" data-region="in">
-      <div><h3>Complete Front Desk: all three systems</h3><p>One dashboard, one setup, one invoice. Branches +₹9,999 each.</p></div>
-      <div><div class="amt">₹24,999<span class="muted small" style="font-weight:500"> / month</span></div><p class="small">vs ₹32,997 separately · setup ₹35,000</p></div>
-      <a class="btn blue" href="#audit">Book free audit</a>
-    </div>
-    <p class="muted small" data-region="in" style="margin-top:14px">Prices exclude GST. Month-to-month after the first two months.</p>
-
-    <div class="grid g3" data-region="us" hidden>
-      <article class="card price">
-        <span class="tag green" style="align-self:flex-start">Start here</span>
-        <h3 style="margin-top:14px">Missed Call Manager</h3>
-        <div class="amt">$249 <span>/ month</span></div>
-        <p class="setup">Setup $300 · per location</p>
-        <ul><li>SMS text-back within a minute of every missed call</li><li>Callback queue ranked by new vs existing patient</li><li>Daily summary</li><li>Keeps your existing number</li></ul>
-        <a class="btn ghost" href="/missed-call-manager">See how it works</a>
-      </article>
-      <article class="card price featured">
-        <span class="tag" style="align-self:flex-start">Most complete</span>
-        <h3 style="margin-top:14px">AI Receptionist</h3>
-        <div class="amt">$549 <span>/ month</span></div>
-        <p class="setup">Setup $1,500 · per location, minutes at cost</p>
-        <ul><li>Answers calls 24/7 from your practice policies</li><li>Books into Google Sheets (Workspace with BAA) or your CRM</li><li>Warm transfer for anything else</li><li>Local dashboard app</li></ul>
-        <a class="btn blue" href="/ai-receptionist">See the receptionist</a>
-      </article>
-      <article class="card price">
-        <span class="tag amber" style="align-self:flex-start">5× guarantee</span>
-        <h3 style="margin-top:14px">Recovery Desk</h3>
-        <div class="amt">$750 <span>/ month</span></div>
-        <p class="setup">Setup $1,000, waived after a 30-day pilot</p>
-        <ul><li>Unscheduled treatment + overdue recall recovery</li><li>SMS outreach + voice callback</li><li>Monday production report</li><li>BAA signed with every practice</li></ul>
-        <a class="btn ghost" href="/recovery-desk">See the Recovery Desk</a>
-      </article>
-    </div>
-    <div class="bundle" data-region="us" hidden>
-      <div><h3>Complete Front Desk: all three systems</h3><p>One dashboard, one setup, one invoice. Per location.</p></div>
-      <div><div class="amt">$1,290<span class="muted small" style="font-weight:500"> / month</span></div><p class="small">vs $1,548 separately · setup $2,000</p></div>
-      <a class="btn blue" href="#audit">Book free audit</a>
-    </div>
-    <p class="muted small" data-region="us" hidden style="margin-top:14px">Month-to-month after the first two months. We sign a Business Associate Agreement with every US practice.</p>
 
     <div class="guarantee">
       <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l14 5v10c0 9-6 16-14 19C12 34 6 27 6 18V8z" fill="#16a34a"/><path d="M13 20l5 5 9-10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <div>
         <h3 style="margin-bottom:.3em">What we put in writing</h3>
-        <p style="margin:0"><b>Recovery Desk:</b> if booked recovered production in a month is under 5× that month's fee, the next month is free. <b>All systems:</b> you own the Google Sheet, the phone number and the data. If you leave, they stay with you.</p>
+        <p style="margin:0"><b>Recovery Desk:</b> if booked recovered production in a month is under 5&times; that month's fee, the next month is free. <b>All systems:</b> you own the Google Sheet, the phone number and the data. If you leave, they stay with you.</p>
       </div>
     </div>
   </div>
@@ -445,7 +372,7 @@
   <div class="wrap" style="max-width:860px">
     <span class="eyebrow">FAQ</span>
     <h2 id="faq-h">Questions clinics ask us</h2>
-    <details><summary>Which system should we start with?</summary><p>Most clinics start with the Missed Call Manager because it is cheap, quick to set up, and shows within two weeks how many patients you were losing. Clinics with no one free to answer the phone go straight to the AI Receptionist. Established clinics with a long unscheduled-treatment list get the fastest return from the Recovery Desk.</p></details>
+    <details><summary>Which system should we start with?</summary><p>Most clinics start with the Missed Call Manager because it is the quickest to set up and shows within two weeks how many patients you were losing. Clinics with no one free to answer the phone go straight to the AI Receptionist. Established clinics with a long unscheduled-treatment list get the fastest return from the Recovery Desk.</p></details>
     <details><summary>Will the AI receptionist give medical advice?</summary><p>No. It answers only from the clinic information you approve, such as timings, services, location, payment and cancellation policy. Anything clinical, anything outside that information, and any mention of pain or an emergency goes to a human.</p></details>
     <details><summary>Where do bookings go?</summary><p>Into a Google Sheet in your own Google account, or into your CRM where it has an API. Your front desk sees everything in a small dashboard app that runs on your own computer.</p></details>
     <details><summary>Do we have to change our phone number?</summary><p>No. We set up call forwarding on no-answer or busy from your existing number to a virtual number. Patients keep calling the number they know.</p></details>
@@ -520,7 +447,7 @@
       </div>
       <div>
         <h3>Systems</h3>
-        <ul><li><a href="/ai-receptionist">AI Receptionist</a></li><li><a href="/missed-call-manager">Missed Call Manager</a></li><li><a href="/recovery-desk">Recovery Desk</a></li><li><a href="/#pricing">Pricing</a></li></ul>
+        <ul><li><a href="/ai-receptionist">AI Receptionist</a></li><li><a href="/missed-call-manager">Missed Call Manager</a></li><li><a href="/recovery-desk">Recovery Desk</a></li><li><a href="/#audit">Contact</a></li></ul>
       </div>
       <div>
         <h3>Trust</h3>

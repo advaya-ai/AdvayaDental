@@ -1,0 +1,217 @@
+WEBVTT
+
+NOTE Captions of what is said in the film, made again of it after cuts. 9ed7805b
+
+REGION
+id:main
+width:100%
+lines:3
+regionanchor:50%,100%
+viewportanchor:50%,94%
+
+STYLE
+::cue { font: 500 4cqmin/1.45 ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; color: #ffffff; background: none; -webkit-text-stroke: 0.055em rgba(0,0,0,0.84); paint-order: stroke fill; text-shadow: 0em 0.05em 0.22em rgba(0,0,0,0.72); letter-spacing: 0.04em; }
+
+c1
+00:00:01.700 --> 00:00:03.597 region:main align:center
+<00:00:01.700>McDonald's <00:00:02.145>pulled <00:00:02.435>its <00:00:02.571>AI <00:00:02.783>drive-thru <00:00:03.316>after
+
+c2
+00:00:03.673 --> 00:00:04.399 region:main align:center
+<00:00:03.673>three <00:00:03.945>years.
+
+c3
+00:00:04.980 --> 00:00:06.131 region:main align:center
+<00:00:04.980>Now <00:00:05.222>it's <00:00:05.367>bringing <00:00:05.657>it <00:00:05.744>back.
+
+c4
+00:00:06.924 --> 00:00:08.086 region:main align:center
+<00:00:06.924>The <00:00:07.089>reason <00:00:07.389>it <00:00:07.515>failed <00:00:07.892>is <00:00:08.018>the
+
+c5
+00:00:08.143 --> 00:00:09.788 region:main align:center
+<00:00:08.143>same <00:00:08.424>reason <00:00:08.666>your <00:00:08.840>AI <00:00:09.140>agent <00:00:09.469>will.
+
+c6
+00:00:10.369 --> 00:00:11.172 region:main align:center
+<00:00:10.369>Stay <00:00:10.688>to <00:00:10.794>the <00:00:10.930>end
+
+c7
+00:00:11.491 --> 00:00:13.039 region:main align:center
+<00:00:11.491>for <00:00:11.665>the <00:00:11.772>test.
+
+c8
+00:00:13.190 --> 00:00:15.299 region:main align:center
+<00:00:13.190>Everyone <00:00:13.654>blamed <00:00:13.964>accents <00:00:14.564>and <00:00:14.787>noise.
+
+c9
+00:00:15.967 --> 00:00:17.690 region:main align:center
+<00:00:15.967>But <00:00:16.151>an <00:00:16.257>industry <00:00:16.663>audit <00:00:17.050>found <00:00:17.418>AI
+
+c10
+00:00:17.747 --> 00:00:18.376 region:main align:center
+<00:00:17.747>voice <00:00:18.018>ordering
+
+c11
+00:00:18.869 --> 00:00:20.823 region:main align:center
+<00:00:18.869>was <00:00:19.228>eighty-one <00:00:19.769>percent <00:00:20.223>accurate <00:00:20.630>on <00:00:20.727>its
+
+c12
+00:00:20.863 --> 00:00:21.221 region:main align:center
+own.
+
+c13
+00:00:21.888 --> 00:00:23.050 region:main align:center
+<00:00:21.888>When <00:00:22.053>it <00:00:22.149>got <00:00:22.323>stuck <00:00:22.662>and <00:00:22.798>handed
+
+c14
+00:00:23.078 --> 00:00:24.240 region:main align:center
+<00:00:23.078>the <00:00:23.194>order <00:00:23.426>to <00:00:23.552>an <00:00:23.629>employee,
+
+c15
+00:00:24.733 --> 00:00:25.411 region:main align:center
+ninety-five.
+
+c16
+00:00:26.329 --> 00:00:27.538 region:main align:center
+<00:00:26.329>Staff <00:00:26.609>were <00:00:26.735>standing <00:00:27.035>right <00:00:27.209>there.
+
+c17
+00:00:28.042 --> 00:00:29.290 region:main align:center
+<00:00:28.042>Nothing <00:00:28.332>called <00:00:28.535>them.
+
+c18
+00:00:29.440 --> 00:00:30.804 region:main align:center
+<00:00:29.440>And <00:00:29.643>the <00:00:29.778>errors <00:00:30.108>weren't <00:00:30.349>random.
+
+c19
+00:00:31.598 --> 00:00:33.001 region:main align:center
+<00:00:31.598>That's <00:00:31.830>the <00:00:31.917>scary <00:00:32.168>part.
+
+c20
+00:00:33.350 --> 00:00:35.004 region:main align:center
+<00:00:33.350>Most <00:00:33.805>wrong <00:00:34.085>orders <00:00:34.356>came <00:00:34.559>from <00:00:34.753>custom
+
+c21
+00:00:35.043 --> 00:00:35.643 region:main align:center
+requests.
+
+c22
+00:00:36.049 --> 00:00:36.997 region:main align:center
+<00:00:36.049>The <00:00:36.194>customer <00:00:36.504>who <00:00:36.649>wants <00:00:36.882>it
+
+c23
+00:00:37.346 --> 00:00:38.139 region:main align:center
+<00:00:37.346>slightly <00:00:37.684>different.
+
+c24
+00:00:38.788 --> 00:00:39.601 region:main align:center
+<00:00:38.788>The <00:00:38.933>system <00:00:39.223>is <00:00:39.348>right
+
+c25
+00:00:40.161 --> 00:00:41.119 region:main align:center
+<00:00:40.161>for <00:00:40.326>almost <00:00:40.626>everyone, <00:00:40.983>and
+
+c26
+00:00:41.428 --> 00:00:42.492 region:main align:center
+<00:00:41.428>keeps <00:00:41.690>getting <00:00:41.913>it <00:00:42.028>wrong <00:00:42.318>for <00:00:42.435>the
+
+c27
+00:00:42.532 --> 00:00:43.567 region:main align:center
+<00:00:42.532>same <00:00:42.870>small <00:00:43.180>group.
+
+c28
+00:00:44.322 --> 00:00:44.905 region:main align:center
+Often,
+
+c29
+00:00:45.173 --> 00:00:46.818 region:main align:center
+<00:00:45.173>your <00:00:45.338>regulars.
+
+c30
+00:00:46.970 --> 00:00:48.334 region:main align:center
+<00:00:46.970>So <00:00:47.203>don't <00:00:47.405>ask <00:00:47.648>how <00:00:47.899>accurate <00:00:48.238>your
+
+c31
+00:00:48.383 --> 00:00:49.051 region:main align:center
+<00:00:48.383>AI <00:00:48.683>is.
+
+c32
+00:00:49.283 --> 00:00:51.227 region:main align:center
+<00:00:49.283>Ask <00:00:49.602>this <00:00:49.805>instead.
+
+c33
+00:00:51.580 --> 00:00:51.977 region:main align:center
+One.
+
+c34
+00:00:52.567 --> 00:00:53.022 region:main align:center
+Mumble,
+
+c35
+00:00:53.457 --> 00:00:54.425 region:main align:center
+<00:00:53.457>or <00:00:53.641>ask <00:00:53.873>for <00:00:53.979>something <00:00:54.241>off <00:00:54.376>the
+
+c36
+00:00:54.453 --> 00:00:54.782 region:main align:center
+menu.
+
+c37
+00:00:55.479 --> 00:00:56.969 region:main align:center
+<00:00:55.479>Does <00:00:55.663>it <00:00:55.750>ask <00:00:55.953>again, <00:00:56.524>or <00:00:56.737>guess
+
+c38
+00:00:56.988 --> 00:00:57.559 region:main align:center
+<00:00:56.988>and <00:00:57.114>carry <00:00:57.327>on?
+
+c39
+00:00:58.256 --> 00:00:58.575 region:main align:center
+Two.
+
+c40
+00:00:59.388 --> 00:01:00.578 region:main align:center
+<00:00:59.388>Make <00:00:59.572>an <00:00:59.649>unusual <00:00:59.978>request, <00:01:00.346>and <00:01:00.433>check
+
+c41
+00:01:00.626 --> 00:01:01.314 region:main align:center
+<00:01:00.626>the <00:01:00.713>final <00:01:00.936>record.
+
+c42
+00:01:01.903 --> 00:01:03.064 region:main align:center
+<00:01:01.903>Did <00:01:02.058>it <00:01:02.135>survive <00:01:02.464>word <00:01:02.668>for <00:01:02.774>word?
+
+c43
+00:01:03.654 --> 00:01:03.973 region:main align:center
+Three.
+
+c44
+00:01:04.670 --> 00:01:05.783 region:main align:center
+<00:01:04.670>When <00:01:04.834>it <00:01:04.931>gives <00:01:05.134>up, <00:01:05.579>can <00:01:05.734>the
+
+c45
+00:01:05.822 --> 00:01:07.321 region:main align:center
+<00:01:05.822>human <00:01:06.102>see <00:01:06.286>the <00:01:06.373>whole <00:01:06.547>conversation, <00:01:07.157>or
+
+c46
+00:01:07.747 --> 00:01:09.692 region:main align:center
+<00:01:07.747>does <00:01:07.921>the <00:01:08.008>customer <00:01:08.318>start <00:01:08.559>over?
+
+c47
+00:01:09.840 --> 00:01:11.127 region:main align:center
+<00:01:09.840>Send <00:01:10.101>this <00:01:10.256>to <00:01:10.363>whoever's <00:01:10.701>choosing <00:01:11.030>your
+
+c48
+00:01:11.194 --> 00:01:11.949 region:main align:center
+<00:01:11.194>AI <00:01:11.523>agent.
+
+c49
+00:01:12.268 --> 00:01:13.796 region:main align:center
+<00:01:12.268>And <00:01:12.453>follow <00:01:12.858>Advaya <00:01:13.294>AI.
+
+c50
+00:01:14.726 --> 00:01:16.371 region:main align:center
+<00:01:14.726>We <00:01:14.900>test <00:01:15.190>what <00:01:15.364>breaks, <00:01:16.003>before <00:01:16.283>your
+
+c51
+00:01:16.409 --> 00:01:17.425 region:main align:center
+<00:01:16.409>customers <00:01:16.835>find <00:01:17.048>it.

@@ -4,7 +4,7 @@ Static, SEO-ready marketing site for **dental.advayaai.in**, with three offers:
 
 | Page | URL |
 |---|---|
-| Home (all three offers, calculators, pricing, FAQ, audit form) | `/` |
+| Home (all three offers, calculators, FAQ, audit form) | `/` |
 | AI Receptionist | `/ai-receptionist` |
 | Missed Call Manager | `/missed-call-manager` |
 | Recovery Desk | `/recovery-desk` |
@@ -20,6 +20,6 @@ There's no build step: plain HTML, one CSS file and one JS file. Vercel serves i
 4. In Google Search Console, add the property and submit `https://dental.advayaai.in/sitemap.xml`.
 
 ## Editing
-- Prices appear in `index.html` (pricing section and offer cards), in each offer page's JSON-LD `offers`, and as calculator fees in `assets/site.js` (`fees`).
+- No prices are published on the site. Every pricing link and "Contact us for pricing" button goes to the audit form (`/#audit`). Quotes are sent after the audit call.
 - The region switch (India ₹ / US $) shows or hides elements marked `data-region="in"` / `data-region="us"`.
 - Keep one `<h1>` per page, titles under about 60 characters and descriptions under about 155.
