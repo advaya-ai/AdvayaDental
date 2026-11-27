@@ -20,6 +20,6 @@ There's no build step: plain HTML, one CSS file and one JS file. Vercel serves i
 4. In Google Search Console, add the property and submit `https://dental.advayaai.in/sitemap.xml`.
 
 ## Editing
-- No prices are published on the site. Every pricing link and "Contact us for pricing" button goes to the audit form (`/#audit`). Quotes are sent after the audit call.
+- Only the Missed Call Manager shows prices (US & international plans): on `missed-call-manager.html` (plan cards, FAQ, JSON-LD `offers`) and on its home-page card. Everything else says "Contact us for pricing" and links to the audit form (`/#audit`).
 - The region switch (India ₹ / US $) shows or hides elements marked `data-region="in"` / `data-region="us"`.
 - Keep one `<h1>` per page, titles under about 60 characters and descriptions under about 155.
